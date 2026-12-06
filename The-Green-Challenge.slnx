@@ -1,9 +1,11 @@
 ﻿<Solution>
   <Project Path="BKPureNature.PureVolumetricFog.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="sc.vegetationspawner.runtime.csproj" />
   <Project Path="URPWizard.csproj" />
   <Project Path="BKPureNature.PureVolumetricFog.Editor.csproj" />
   <Project Path="Unity.StarterAssets.csproj" />
   <Project Path="Unity.StarterAssets.Editor.csproj" />
+  <Project Path="sc.vegetationspawner.editor.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
 </Solution>
