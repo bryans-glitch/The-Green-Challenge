@@ -1,0 +1,218 @@
+
+using UnityEngine;
+
+public class SistemaLixo : MonoBehaviour
+{
+    [Header("Referências")]
+    public Camera camara;
+    public Transform pontoDeTransporte;
+
+    [Header("Configurações")]
+    public float distancia = 10f;
+
+    private GameObject lixoAtual;
+    private Collider[] colisoresLixo;
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            if (lixoAtual == null)
+            {
+                ApanharLixo();
+            }
+            else
+            {
+                TentarDepositar();
+            }
+        }
+    }
+
+    // APANHAR LIXO
+    void ApanharLixo()
+    {
+        Ray raio = new Ray(
+            camara.transform.position,
+            camara.transform.forward
+        );
+
+        RaycastHit[] hits = Physics.RaycastAll(raio, distancia);
+
+        foreach (RaycastHit hit in hits)
+        {
+            IdentificarLixo identificacao =
+                hit.collider.GetComponentInParent<IdentificarLixo>();
+
+            if (identificacao != null)
+            {
+                lixoAtual = identificacao.gameObject;
+
+                Debug.Log("Lixo apanhado: " + identificacao.tipo);
+
+                colisoresLixo =
+                    lixoAtual.GetComponentsInChildren<Collider>();
+
+                foreach (Collider col in colisoresLixo)
+                {
+                    col.enabled = false;
+                }
+
+                lixoAtual.transform.SetParent(pontoDeTransporte);
+
+                lixoAtual.transform.localPosition = Vector3.zero;
+                lixoAtual.transform.localRotation = Quaternion.identity;
+
+                return;
+            }
+        }
+    }
+
+    // TENTAR DEPOSITAR
+    void TentarDepositar()
+    {
+        Ray raio = new Ray(
+            camara.transform.position,
+            camara.transform.forward
+        );
+
+        RaycastHit hit;
+
+        if (Physics.Raycast(raio, out hit, distancia))
+        {
+            Ecoponto ecoponto =
+                hit.collider.GetComponentInParent<Ecoponto>();
+
+            if (ecoponto != null)
+            {
+                bool correto = ecoponto.Depositar(lixoAtual);
+
+                if (correto)
+                {
+                    Debug.Log("DEPOSITO CORRETO!");
+
+                    lixoAtual = null;
+                    colisoresLixo = null;
+                }
+                else
+                {
+                    Debug.Log("DEPOSITO ERRADO!");
+
+                    LargarLixo();
+                }
+            }
+        }
+    }
+
+    // LARGAR LIXO ATRÁS DO JOGADOR
+    void LargarLixo()
+    {
+        if (lixoAtual == null)
+            return;
+
+        Debug.Log("A LARGAR LIXO: " + lixoAtual.name);
+
+        // Calcula uma posição atrás do jogador
+        Vector3 posicao = camara.transform.position
+            - camara.transform.forward * 1.2f;
+
+        // Procura uma superfície por baixo da posição
+        RaycastHit[] hits = Physics.RaycastAll(
+            posicao + Vector3.up * 10f,
+            Vector3.down,
+            30f
+        );
+
+        bool encontrouChao = false;
+        float alturaMaisBaixa = Mathf.Infinity;
+
+        foreach (RaycastHit hit in hits)
+        {
+            // Ignora o jogador
+            if (hit.transform.root == transform.root)
+                continue;
+
+            // Ignora os ecopontos
+            if (hit.collider.GetComponentInParent<Ecoponto>() != null)
+                continue;
+
+            // Escolhe a superfície mais baixa
+            if (hit.point.y < alturaMaisBaixa)
+            {
+                alturaMaisBaixa = hit.point.y;
+                posicao = hit.point;
+                encontrouChao = true;
+            }
+        }
+
+        if (!encontrouChao)
+        {
+            Debug.LogWarning(
+                "Não foi encontrada uma superfície para largar o lixo!"
+            );
+            return;
+        }
+
+        // Retira o lixo do ponto de transporte
+        lixoAtual.transform.SetParent(null);
+
+        // Coloca o objeto na posição encontrada
+        lixoAtual.transform.position = posicao;
+
+        // Reativa os colisores
+        foreach (Collider col in colisoresLixo)
+        {
+            if (col != null)
+            {
+                col.enabled = true;
+            }
+        }
+
+        // Corrige a altura usando os limites visuais do objeto
+        Bounds limites = new Bounds(
+            lixoAtual.transform.position,
+            Vector3.zero
+        );
+
+        bool encontrouLimites = false;
+
+        Renderer[] renderizadores =
+            lixoAtual.GetComponentsInChildren<Renderer>();
+
+        foreach (Renderer r in renderizadores)
+        {
+            if (!encontrouLimites)
+            {
+                limites = r.bounds;
+                encontrouLimites = true;
+            }
+            else
+            {
+                limites.Encapsulate(r.bounds);
+            }
+        }
+
+        // Evita que o modelo fique enterrado no chão
+        if (encontrouLimites)
+        {
+            float correcao =
+                posicao.y + 0.05f - limites.min.y;
+
+            lixoAtual.transform.position +=
+                Vector3.up * correcao;
+        }
+
+        Debug.Log(
+            "POSICAO FINAL DO LIXO: " +
+            lixoAtual.transform.position
+        );
+
+        Debug.Log(
+            "LIXO ATIVO: " +
+            lixoAtual.activeInHierarchy
+        );
+
+        // Limpa as referências
+        lixoAtual = null;
+        colisoresLixo = null;
+    }
+}

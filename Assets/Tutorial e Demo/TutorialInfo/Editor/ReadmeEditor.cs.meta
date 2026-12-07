@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 476cc7d7cd9874016adc216baab94a0a
+guid: e968339c0fb0b8d449a3425b4f0e74c3
 timeCreated: 1484146680
 licenseType: Store
 MonoImporter:
@@ -10,10 +10,3 @@ MonoImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 196526
-  packageName: First Person + Third Person | Character Controllers
-  packageVersion: 2.0.2
-  assetPath: Assets/TutorialInfo/Editor/ReadmeEditor.cs
-  uploadId: 1032646

@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: fcf7219bab7fe46a1ad266029b2fee19
+guid: 174c52994f51ff74ca0e263ec87af6d9
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -10,10 +10,3 @@ MonoImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 196526
-  packageName: First Person + Third Person | Character Controllers
-  packageVersion: 2.0.2
-  assetPath: Assets/TutorialInfo/Readme.cs
-  uploadId: 1032646
