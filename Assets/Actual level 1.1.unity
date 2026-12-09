@@ -924,7 +924,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d3eac6f8373ac2409431dd98c340064, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  playerCamera: {fileID: 0}
+  reachRange: 2.5
   water: {fileID: 612951048}
+  promptMessage: Press E to Turn Off Water
 --- !u!65 &294540242
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2380,6 +2383,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WindZone
       objectReference: {fileID: 0}
+    - target: {fileID: 1000011479749790, guid: ba124179af6a3a7469f127358241673d, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 1000011581638164, guid: ba124179af6a3a7469f127358241673d, type: 3}
       propertyPath: m_Name
       value: LighCover Kitchen
@@ -2415,6 +2422,14 @@ PrefabInstance:
     - target: {fileID: 1000014031975990, guid: ba124179af6a3a7469f127358241673d, type: 3}
       propertyPath: m_Name
       value: Point light Kitchen
+      objectReference: {fileID: 0}
+    - target: {fileID: 1000014104729532, guid: ba124179af6a3a7469f127358241673d, type: 3}
+      propertyPath: m_Name
+      value: buttonshower
+      objectReference: {fileID: 0}
+    - target: {fileID: 1000014104729532, guid: ba124179af6a3a7469f127358241673d, type: 3}
+      propertyPath: m_TagString
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 4000012273873390, guid: ba124179af6a3a7469f127358241673d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2506,6 +2521,9 @@ PrefabInstance:
     - {fileID: 114000012751682006, guid: ba124179af6a3a7469f127358241673d, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 4000010052523596, guid: ba124179af6a3a7469f127358241673d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1642424281}
     - targetCorrespondingSourceObject: {fileID: 4000010408394050, guid: ba124179af6a3a7469f127358241673d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1303353577}
@@ -2552,6 +2570,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1000011053122722, guid: ba124179af6a3a7469f127358241673d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 709334814}
+    - targetCorrespondingSourceObject: {fileID: 1000014104729532, guid: ba124179af6a3a7469f127358241673d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1571964544}
+    - targetCorrespondingSourceObject: {fileID: 1000014104729532, guid: ba124179af6a3a7469f127358241673d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1571964545}
     - targetCorrespondingSourceObject: {fileID: 1000013511788016, guid: ba124179af6a3a7469f127358241673d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1792985529}
@@ -5434,6 +5458,53 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: cfcf075e496092c489e38a82a64dd637, type: 3}
   m_PrefabInstance: {fileID: 1560990811}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1571964539 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1000014104729532, guid: ba124179af6a3a7469f127358241673d, type: 3}
+  m_PrefabInstance: {fileID: 709334808}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1571964540 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4000010052523596, guid: ba124179af6a3a7469f127358241673d, type: 3}
+  m_PrefabInstance: {fileID: 709334808}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1571964544
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1571964539}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.09901399, y: 0.23327392, z: 0.19099002}
+  m_Center: {x: -0.0000019073486, y: 0, z: 0}
+--- !u!114 &1571964545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1571964539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97485aa2b403b9c4ba3abced456b4c55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  playerCamera: {fileID: 0}
+  reachRange: 2.5
+  watershower: {fileID: 1642424283}
+  promptMessage: Press E to Turn Off Shower
 --- !u!1001 &1613508616
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5603,6 +5674,93 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5831d4dc964245b4d935906496064f8f, type: 3}
+--- !u!1001 &1642424280
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1571964540}
+    m_Modifications:
+    - target: {fileID: 688527928792375571, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: looping
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.55469054
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.6840036
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.32112733
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.6988919
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.029281
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.038066745
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.013254445
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.97561884
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.061500974
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.2102615
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 172.786
+      objectReference: {fileID: 0}
+    - target: {fileID: 5551718882146614446, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_Name
+      value: watershower
+      objectReference: {fileID: 0}
+    - target: {fileID: 5551718882146614446, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+--- !u!4 &1642424281 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1819523630791561658, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+  m_PrefabInstance: {fileID: 1642424280}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &1642424283 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 688527928792375571, guid: ca5678a67971360408484fc2051d9d2e, type: 3}
+  m_PrefabInstance: {fileID: 1642424280}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1654044764
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5927,7 +6085,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d9361871b0bc8e948922c0d835cc6c39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  playerCamera: {fileID: 0}
+  reachRange: 2.5
   waterkitchen: {fileID: 1303353579}
+  promptMessage: Press E to Turn Off Water
 --- !u!65 &1792985529
 BoxCollider:
   m_ObjectHideFlags: 0
