@@ -15,6 +15,7 @@ public class SistemaLixo : MonoBehaviour
 
     void Update()
     {
+        // APANHAR OU DEPOSITAR COM E
         if (Input.GetKeyDown(KeyCode.E))
         {
             if (lixoAtual == null)
@@ -24,6 +25,15 @@ public class SistemaLixo : MonoBehaviour
             else
             {
                 TentarDepositar();
+            }
+        }
+
+        // LARGAR LIVREMENTE COM Q
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            if (lixoAtual != null)
+            {
+                LargarLivremente();
             }
         }
     }
@@ -103,19 +113,34 @@ public class SistemaLixo : MonoBehaviour
         }
     }
 
-    // LARGAR LIXO ATRÁS DO JOGADOR
+    // LARGAR LIXO ATRÁS E AO LADO DO JOGADOR
     void LargarLixo()
+    {
+        Vector3 posicao =
+            camara.transform.position
+            - camara.transform.forward * 2.0f
+            + camara.transform.right * 0.8f;
+
+        LargarLixoNaPosicao(posicao);
+    }
+
+    // LARGAR LIVREMENTE NO LOCAL ONDE ESTÁ A SER SEGURADO
+    void LargarLivremente()
+    {
+        Debug.Log("LIXO LARGADO LIVREMENTE!");
+
+        Vector3 posicao = pontoDeTransporte.position;
+
+        LargarLixoNaPosicao(posicao);
+    }
+
+    // MÉTODO COMUM PARA LARGAR O LIXO NO CHÃO
+    void LargarLixoNaPosicao(Vector3 posicao)
     {
         if (lixoAtual == null)
             return;
 
-        Debug.Log("A LARGAR LIXO: " + lixoAtual.name);
-
-        // Calcula uma posição atrás do jogador
-        Vector3 posicao = camara.transform.position
-            - camara.transform.forward * 1.2f;
-
-        // Procura uma superfície por baixo da posição
+        // Procura o chão por baixo da posição escolhida
         RaycastHit[] hits = Physics.RaycastAll(
             posicao + Vector3.up * 10f,
             Vector3.down,
@@ -146,16 +171,13 @@ public class SistemaLixo : MonoBehaviour
 
         if (!encontrouChao)
         {
-            Debug.LogWarning(
-                "Não foi encontrada uma superfície para largar o lixo!"
-            );
+            Debug.LogWarning("Não foi encontrado chão para largar o lixo!");
             return;
         }
 
         // Retira o lixo do ponto de transporte
         lixoAtual.transform.SetParent(null);
 
-        // Coloca o objeto na posição encontrada
         lixoAtual.transform.position = posicao;
 
         // Reativa os colisores
@@ -167,7 +189,7 @@ public class SistemaLixo : MonoBehaviour
             }
         }
 
-        // Corrige a altura usando os limites visuais do objeto
+        // Corrige a altura para o objeto não ficar enterrado
         Bounds limites = new Bounds(
             lixoAtual.transform.position,
             Vector3.zero
@@ -191,7 +213,6 @@ public class SistemaLixo : MonoBehaviour
             }
         }
 
-        // Evita que o modelo fique enterrado no chão
         if (encontrouLimites)
         {
             float correcao =
@@ -201,15 +222,7 @@ public class SistemaLixo : MonoBehaviour
                 Vector3.up * correcao;
         }
 
-        Debug.Log(
-            "POSICAO FINAL DO LIXO: " +
-            lixoAtual.transform.position
-        );
-
-        Debug.Log(
-            "LIXO ATIVO: " +
-            lixoAtual.activeInHierarchy
-        );
+        Debug.Log("POSICAO FINAL DO LIXO: " + lixoAtual.transform.position);
 
         // Limpa as referências
         lixoAtual = null;
