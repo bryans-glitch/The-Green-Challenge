@@ -17,7 +17,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/nivel1.unity
     guid: c93f9df7e6a72464f84c571cc1b00f8e
-  - enabled: 1
+  - enabled: 0
     path: Assets/Test Lvl (1.1).unity
     guid: 8761a48c4f1cd3d49a597bc4551382f4
   m_configObjects:

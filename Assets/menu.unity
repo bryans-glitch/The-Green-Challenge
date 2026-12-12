@@ -1227,7 +1227,7 @@ MonoBehaviour:
   - {fileID: 1514350911}
   storyPanel: {fileID: 1002700334}
   howToPlayPanel: {fileID: 79420319}
-  firstLevelSceneName: Test Lvl (1.1)
+  firstLevelSceneName: Test Filipa
 --- !u!1 &1741832403
 GameObject:
   m_ObjectHideFlags: 0
