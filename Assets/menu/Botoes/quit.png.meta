@@ -118,12 +118,12 @@ TextureImporter:
       name: menus (4) (1)_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 800
-        height: 600
+        x: 166
+        y: 146
+        width: 468
+        height: 114
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d1eb606df38462d4699ae2644bf68aae
     internalID: 0
     vertices: []
     indices: 
