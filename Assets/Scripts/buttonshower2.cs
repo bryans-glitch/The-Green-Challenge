@@ -88,6 +88,12 @@ public class buttonshower2 : MonoBehaviour
         ligada = false;
         isLookingAtButton = false;
 
+        // Avisa o gestor de missões (conta +1 em "Turn off taps")
+        if (MissionManager.Instance != null)
+        {
+            MissionManager.Instance.AddProgress(MissionType.Taps);
+        }
+
         Debug.Log("Shower water turned off!");
     }
 

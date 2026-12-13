@@ -11,7 +11,8 @@ public class LightSwitchInteraction : MonoBehaviour
     [SerializeField] private Light[] lightsToControl;
 
     [Header("Prompt")]
-    [SerializeField] private string promptMessage =
+    [SerializeField]
+    private string promptMessage =
         "Press E to Toggle Light";
 
     private bool isLookingAtSwitch;
@@ -111,6 +112,20 @@ public class LightSwitchInteraction : MonoBehaviour
             if (lightComponent != null)
             {
                 lightComponent.enabled = turnOn;
+            }
+        }
+
+        // Avisa o gestor de missões:
+        // apagar as luzes conta +1, voltar a acendê-las tira 1
+        if (MissionManager.Instance != null)
+        {
+            if (turnOn)
+            {
+                MissionManager.Instance.RemoveProgress(MissionType.Lights);
+            }
+            else
+            {
+                MissionManager.Instance.AddProgress(MissionType.Lights);
             }
         }
 
