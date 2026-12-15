@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class SistemaLixo : MonoBehaviour
@@ -99,6 +98,12 @@ public class SistemaLixo : MonoBehaviour
                 if (correto)
                 {
                     Debug.Log("DEPOSITO CORRETO!");
+
+                    // Avisa o gestor de missões (conta +1 em "Separate waste")
+                    if (MissionManager.Instance != null)
+                    {
+                        MissionManager.Instance.AddProgress(MissionType.Waste);
+                    }
 
                     lixoAtual = null;
                     colisoresLixo = null;

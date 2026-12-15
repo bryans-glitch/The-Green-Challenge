@@ -88,6 +88,12 @@ public class faucetkitchen : MonoBehaviour
         ligada = false;
         isLookingAtFaucet = false;
 
+        // Avisa o gestor de missões (conta +1 em "Turn off taps")
+        if (MissionManager.Instance != null)
+        {
+            MissionManager.Instance.AddProgress(MissionType.Taps);
+        }
+
         Debug.Log("Kitchen water turned off!");
     }
 

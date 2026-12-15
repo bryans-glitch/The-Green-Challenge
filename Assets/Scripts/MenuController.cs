@@ -11,7 +11,7 @@ public class MenuController : MonoBehaviour
     [SerializeField] private GameObject howToPlayPanel;
 
     [Header("Cena do Nivel 1")]
-    [SerializeField] private string firstLevelSceneName = "Test Lvl (1.1)";
+    [SerializeField] private string firstLevelSceneName = "Test Filipa";
 
     private void Start()
     {
