@@ -2155,7 +2155,6 @@ GameObject:
   - component: {fileID: 132226257}
   - component: {fileID: 132226256}
   - component: {fileID: 132226259}
-  - component: {fileID: 132226260}
   m_Layer: 0
   m_Name: Plane (18)
   m_TagString: Untagged
@@ -2274,23 +2273,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &132226260
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 132226254}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1 &132411849
 GameObject:
   m_ObjectHideFlags: 0
@@ -3866,7 +3848,6 @@ GameObject:
   - component: {fileID: 226372490}
   - component: {fileID: 226372489}
   - component: {fileID: 226372492}
-  - component: {fileID: 226372493}
   m_Layer: 0
   m_Name: Plane (53)
   m_TagString: Untagged
@@ -3986,23 +3967,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &226372493
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 226372487}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &228020225
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5711,7 +5675,6 @@ GameObject:
   - component: {fileID: 346358486}
   - component: {fileID: 346358485}
   - component: {fileID: 346358488}
-  - component: {fileID: 346358489}
   m_Layer: 0
   m_Name: Plane (33)
   m_TagString: Untagged
@@ -5832,23 +5795,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &346358489
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 346358483}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &346890047
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6031,7 +5977,6 @@ GameObject:
   - component: {fileID: 364526556}
   - component: {fileID: 364526555}
   - component: {fileID: 364526558}
-  - component: {fileID: 364526559}
   m_Layer: 0
   m_Name: Plane (43)
   m_TagString: Untagged
@@ -6151,23 +6096,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &364526559
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 364526553}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!114 &365367480
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8440,7 +8368,6 @@ GameObject:
   - component: {fileID: 509366149}
   - component: {fileID: 509366148}
   - component: {fileID: 509366151}
-  - component: {fileID: 509366152}
   m_Layer: 0
   m_Name: Plane (24)
   m_TagString: Untagged
@@ -8558,23 +8485,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &509366152
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 509366146}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &510085138
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9951,7 +9861,6 @@ GameObject:
   - component: {fileID: 584283395}
   - component: {fileID: 584283394}
   - component: {fileID: 584283397}
-  - component: {fileID: 584283398}
   m_Layer: 0
   m_Name: Plane (23)
   m_TagString: Untagged
@@ -10068,23 +9977,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &584283398
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 584283392}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &584622661
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10830,7 +10722,6 @@ GameObject:
   - component: {fileID: 634994580}
   - component: {fileID: 634994579}
   - component: {fileID: 634994582}
-  - component: {fileID: 634994583}
   m_Layer: 0
   m_Name: Plane (27)
   m_TagString: Untagged
@@ -10948,23 +10839,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &634994583
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 634994577}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &638065246
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11052,7 +10926,6 @@ GameObject:
   - component: {fileID: 642588746}
   - component: {fileID: 642588745}
   - component: {fileID: 642588748}
-  - component: {fileID: 642588749}
   m_Layer: 0
   m_Name: Plane (40)
   m_TagString: Untagged
@@ -11170,23 +11043,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &642588749
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 642588743}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1 &643218824
 GameObject:
   m_ObjectHideFlags: 0
@@ -11200,7 +11056,6 @@ GameObject:
   - component: {fileID: 643218827}
   - component: {fileID: 643218826}
   - component: {fileID: 643218829}
-  - component: {fileID: 643218830}
   m_Layer: 0
   m_Name: Plane (35)
   m_TagString: Untagged
@@ -11318,23 +11173,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &643218830
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 643218824}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &645730488
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11685,7 +11523,6 @@ GameObject:
   - component: {fileID: 658981541}
   - component: {fileID: 658981540}
   - component: {fileID: 658981543}
-  - component: {fileID: 658981544}
   m_Layer: 0
   m_Name: Plane (52)
   m_TagString: Untagged
@@ -11803,23 +11640,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &658981544
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 658981538}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &660787523
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11890,7 +11710,6 @@ GameObject:
   - component: {fileID: 666601471}
   - component: {fileID: 666601470}
   - component: {fileID: 666601473}
-  - component: {fileID: 666601474}
   m_Layer: 0
   m_Name: Plane (14)
   m_TagString: Untagged
@@ -12008,23 +11827,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &666601474
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 666601468}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!4 &670842519 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4415611076490568, guid: a57736e3d6e15e54c85ebc423256ee78, type: 3}
@@ -12896,7 +12698,6 @@ GameObject:
   - component: {fileID: 777187333}
   - component: {fileID: 777187332}
   - component: {fileID: 777187335}
-  - component: {fileID: 777187336}
   m_Layer: 0
   m_Name: Plane (49)
   m_TagString: Untagged
@@ -13017,23 +12818,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &777187336
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 777187330}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &779212401
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14599,7 +14383,6 @@ GameObject:
   - component: {fileID: 871469478}
   - component: {fileID: 871469477}
   - component: {fileID: 871469480}
-  - component: {fileID: 871469481}
   m_Layer: 0
   m_Name: Plane (13)
   m_TagString: Untagged
@@ -14716,23 +14499,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &871469481
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 871469475}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &873011037
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15896,7 +15662,6 @@ GameObject:
   - component: {fileID: 921726050}
   - component: {fileID: 921726049}
   - component: {fileID: 921726052}
-  - component: {fileID: 921726053}
   m_Layer: 0
   m_Name: Plane (25)
   m_TagString: Untagged
@@ -16017,23 +15782,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &921726053
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 921726047}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1 &932844756
 GameObject:
   m_ObjectHideFlags: 0
@@ -16047,7 +15795,6 @@ GameObject:
   - component: {fileID: 932844759}
   - component: {fileID: 932844758}
   - component: {fileID: 932844761}
-  - component: {fileID: 932844762}
   m_Layer: 0
   m_Name: Plane (38)
   m_TagString: Untagged
@@ -16168,23 +15915,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &932844762
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 932844756}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &939252603
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16491,8 +16221,6 @@ GameObject:
   - component: {fileID: 956132611}
   - component: {fileID: 956132610}
   - component: {fileID: 956132609}
-  - component: {fileID: 956132612}
-  - component: {fileID: 956132613}
   m_Layer: 0
   m_Name: Plane (12)
   m_TagString: Untagged
@@ -16510,12 +16238,9 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.006161362, z: -0, w: 0.99998105}
   m_LocalPosition: {x: 7.760191, y: 0, z: 10.992107}
-  m_LocalScale: {x: 0.32865813, y: 0.32865807, z: 0.32865813}
+  m_LocalScale: {x: 0.3286582, y: 0.32865807, z: 0.3286582}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1945026669}
-  - {fileID: 1063595028}
-  - {fileID: 1726713904}
+  m_Children: []
   m_Father: {fileID: 1274853670}
   m_LocalEulerAnglesHint: {x: 0, y: -32.897, z: 0}
 --- !u!64 &956132609
@@ -16597,37 +16322,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 956132607}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
---- !u!114 &956132612
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 956132607}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
-  distanciaInteracao: 3
-  camara: {fileID: 623100068}
---- !u!114 &956132613
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 956132607}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!4 &959209271 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4632176470643508, guid: 8ffb090af6d552c4791226a43d0b4daf, type: 3}
@@ -17785,7 +17479,6 @@ GameObject:
   - component: {fileID: 1050907210}
   - component: {fileID: 1050907209}
   - component: {fileID: 1050907212}
-  - component: {fileID: 1050907213}
   m_Layer: 0
   m_Name: Plane (17)
   m_TagString: Untagged
@@ -17904,23 +17597,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1050907213
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1050907207}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1050984555
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17991,7 +17667,6 @@ GameObject:
   - component: {fileID: 1053648409}
   - component: {fileID: 1053648408}
   - component: {fileID: 1053648411}
-  - component: {fileID: 1053648412}
   m_Layer: 0
   m_Name: Plane (37)
   m_TagString: Untagged
@@ -18111,23 +17786,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1053648412
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1053648406}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!4 &1060914235 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8871270742921948438, guid: 02b5cf77c27b0834786f65936a07cdfb, type: 3}
@@ -18139,7 +17797,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 956132608}
+    m_TransformParent: {fileID: 1616872445}
     m_Modifications:
     - target: {fileID: 3483241272818766890, guid: 12866b092af09e04e9ad74e8a54720c2, type: 3}
       propertyPath: m_Name
@@ -18147,7 +17805,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4259602428311621264, guid: 12866b092af09e04e9ad74e8a54720c2, type: 3}
       propertyPath: m_LocalScale.x
-      value: 3.042675
+      value: 3.0426743
       objectReference: {fileID: 0}
     - target: {fileID: 4259602428311621264, guid: 12866b092af09e04e9ad74e8a54720c2, type: 3}
       propertyPath: m_LocalScale.y
@@ -18155,7 +17813,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4259602428311621264, guid: 12866b092af09e04e9ad74e8a54720c2, type: 3}
       propertyPath: m_LocalScale.z
-      value: 3.042675
+      value: 3.0426743
       objectReference: {fileID: 0}
     - target: {fileID: 4259602428311621264, guid: 12866b092af09e04e9ad74e8a54720c2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -18220,7 +17878,6 @@ GameObject:
   - component: {fileID: 1070192220}
   - component: {fileID: 1070192219}
   - component: {fileID: 1070192222}
-  - component: {fileID: 1070192223}
   m_Layer: 0
   m_Name: Plane (39)
   m_TagString: Untagged
@@ -18340,23 +17997,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1070192223
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1070192217}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1075129855
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18937,7 +18577,6 @@ GameObject:
   - component: {fileID: 1099772197}
   - component: {fileID: 1099772196}
   - component: {fileID: 1099772199}
-  - component: {fileID: 1099772200}
   m_Layer: 0
   m_Name: Plane (34)
   m_TagString: Untagged
@@ -19057,23 +18696,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1099772200
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1099772194}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!4 &1100829549 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4415611076490568, guid: a57736e3d6e15e54c85ebc423256ee78, type: 3}
@@ -21018,7 +20640,6 @@ GameObject:
   - component: {fileID: 1225548772}
   - component: {fileID: 1225548771}
   - component: {fileID: 1225548774}
-  - component: {fileID: 1225548775}
   m_Layer: 0
   m_Name: Plane (44)
   m_TagString: Untagged
@@ -21139,23 +20760,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1225548775
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1225548769}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1 &1230110611
 GameObject:
   m_ObjectHideFlags: 0
@@ -21169,7 +20773,6 @@ GameObject:
   - component: {fileID: 1230110614}
   - component: {fileID: 1230110613}
   - component: {fileID: 1230110616}
-  - component: {fileID: 1230110617}
   m_Layer: 0
   m_Name: Plane (30)
   m_TagString: Untagged
@@ -21286,23 +20889,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1230110617
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1230110611}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1233964589
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22304,6 +21890,7 @@ Transform:
   - {fileID: 1139712795}
   - {fileID: 524132997}
   - {fileID: 568047480}
+  - {fileID: 1616872445}
   - {fileID: 956132608}
   - {fileID: 871469476}
   - {fileID: 666601469}
@@ -22691,7 +22278,6 @@ GameObject:
   - component: {fileID: 1318777727}
   - component: {fileID: 1318777726}
   - component: {fileID: 1318777729}
-  - component: {fileID: 1318777730}
   m_Layer: 0
   m_Name: Plane (22)
   m_TagString: Untagged
@@ -22812,23 +22398,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1318777730
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1318777724}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1319175721
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23826,7 +23395,6 @@ GameObject:
   - component: {fileID: 1376574426}
   - component: {fileID: 1376574425}
   - component: {fileID: 1376574428}
-  - component: {fileID: 1376574429}
   m_Layer: 0
   m_Name: Plane (50)
   m_TagString: Untagged
@@ -23946,23 +23514,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1376574429
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1376574423}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!4 &1380539744 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7810811430698677465, guid: 55df7203b7aeafa40b514e8aff286747, type: 3}
@@ -25605,7 +25156,6 @@ GameObject:
   - component: {fileID: 1465700903}
   - component: {fileID: 1465700902}
   - component: {fileID: 1465700905}
-  - component: {fileID: 1465700906}
   m_Layer: 0
   m_Name: Plane (36)
   m_TagString: Untagged
@@ -25723,23 +25273,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1465700906
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1465700900}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1 &1467788840
 GameObject:
   m_ObjectHideFlags: 0
@@ -26344,7 +25877,6 @@ GameObject:
   - component: {fileID: 1514828446}
   - component: {fileID: 1514828445}
   - component: {fileID: 1514828448}
-  - component: {fileID: 1514828449}
   m_Layer: 0
   m_Name: Plane (46)
   m_TagString: Untagged
@@ -26462,23 +25994,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1514828449
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1514828443}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1517488232
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26733,7 +26248,6 @@ GameObject:
   - component: {fileID: 1536905573}
   - component: {fileID: 1536905572}
   - component: {fileID: 1536905575}
-  - component: {fileID: 1536905576}
   m_Layer: 0
   m_Name: Plane (31)
   m_TagString: Untagged
@@ -26853,23 +26367,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1536905576
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1536905570}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1537287786
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27981,6 +27478,74 @@ ReflectionProbe:
   m_UseOcclusionCulling: 1
   m_Importance: 1
   m_CustomBakedTexture: {fileID: 0}
+--- !u!1 &1616872444
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1616872445}
+  - component: {fileID: 1616872447}
+  - component: {fileID: 1616872446}
+  m_Layer: 0
+  m_Name: 12
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1616872445
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1616872444}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.006161362, z: -0, w: 0.99998105}
+  m_LocalPosition: {x: 7.760191, y: 0, z: 10.992107}
+  m_LocalScale: {x: 0.32865816, y: 0.32865807, z: 0.32865816}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1945026669}
+  - {fileID: 1063595028}
+  - {fileID: 1726713904}
+  m_Father: {fileID: 1274853670}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1616872446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1616872444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f98805ee72a5e4e428bf935952660bf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaPlantacao
+  camara: {fileID: 623100068}
+  sistemaSementes: {fileID: 853643003}
+  areaPlantacao: {fileID: 956132609}
+  prefabArvore: {fileID: 1157028143247034, guid: 5d17181ed2b7b194292f44c2cdf97bda, type: 3}
+  distanciaInteracao: 8
+  margem: 2
+--- !u!114 &1616872447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1616872444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &1619168374 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5143300145124512265, guid: 7cbfca16bb4ef3544a79eea0366c4781, type: 3}
@@ -28493,7 +28058,6 @@ GameObject:
   - component: {fileID: 1639426981}
   - component: {fileID: 1639426980}
   - component: {fileID: 1639426983}
-  - component: {fileID: 1639426984}
   m_Layer: 0
   m_Name: Plane (28)
   m_TagString: Untagged
@@ -28613,23 +28177,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1639426984
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1639426978}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!114 &1639849306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29237,7 +28784,6 @@ GameObject:
   - component: {fileID: 1671519027}
   - component: {fileID: 1671519026}
   - component: {fileID: 1671519029}
-  - component: {fileID: 1671519030}
   m_Layer: 0
   m_Name: Plane (45)
   m_TagString: Untagged
@@ -29357,23 +28903,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1671519030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1671519024}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!4 &1679555147 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4197058723205850771, guid: 7af43ea3c4b34c949806f89c5482c7df, type: 3}
@@ -30371,7 +29900,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 956132608}
+    m_TransformParent: {fileID: 1616872445}
     m_Modifications:
     - target: {fileID: 100000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_Name
@@ -30379,7 +29908,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 3.042675
+      value: 3.0426745
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_LocalScale.y
@@ -30387,11 +29916,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_LocalScale.z
-      value: 3.042675
+      value: 3.0426745
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.6727322
+      value: 1.6727321
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_LocalPosition.y
@@ -30399,7 +29928,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.9234861
+      value: 0.92348605
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9ee795c5ee7c7d7439a7483c1c872ca5, type: 3}
       propertyPath: m_LocalRotation.w
@@ -32833,7 +32362,6 @@ GameObject:
   - component: {fileID: 1848430317}
   - component: {fileID: 1848430316}
   - component: {fileID: 1848430319}
-  - component: {fileID: 1848430320}
   m_Layer: 0
   m_Name: Plane (47)
   m_TagString: Untagged
@@ -32953,23 +32481,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1848430320
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1848430314}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1854770334
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33895,7 +33406,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 956132608}
+    m_TransformParent: {fileID: 1616872445}
     m_Modifications:
     - target: {fileID: 1239249546194984050, guid: 019fba470d88ab04786ab35995dd7351, type: 3}
       propertyPath: m_Name
@@ -33903,7 +33414,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907663986727601864, guid: 019fba470d88ab04786ab35995dd7351, type: 3}
       propertyPath: m_LocalScale.x
-      value: 4.530847
+      value: 4.5308466
       objectReference: {fileID: 0}
     - target: {fileID: 1907663986727601864, guid: 019fba470d88ab04786ab35995dd7351, type: 3}
       propertyPath: m_LocalScale.y
@@ -33911,7 +33422,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1907663986727601864, guid: 019fba470d88ab04786ab35995dd7351, type: 3}
       propertyPath: m_LocalScale.z
-      value: 4.530847
+      value: 4.5308466
       objectReference: {fileID: 0}
     - target: {fileID: 1907663986727601864, guid: 019fba470d88ab04786ab35995dd7351, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34463,7 +33974,6 @@ GameObject:
   - component: {fileID: 1978036319}
   - component: {fileID: 1978036318}
   - component: {fileID: 1978036321}
-  - component: {fileID: 1978036322}
   m_Layer: 0
   m_Name: Plane (54)
   m_TagString: Untagged
@@ -34583,23 +34093,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &1978036322
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1978036316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &1980630948
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36277,7 +35770,6 @@ GameObject:
   - component: {fileID: 2076044391}
   - component: {fileID: 2076044390}
   - component: {fileID: 2076044393}
-  - component: {fileID: 2076044394}
   m_Layer: 0
   m_Name: Plane (21)
   m_TagString: Untagged
@@ -36398,23 +35890,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &2076044394
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2076044388}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1 &2077148074
 GameObject:
   m_ObjectHideFlags: 0
@@ -36719,7 +36194,6 @@ GameObject:
   - component: {fileID: 2111981977}
   - component: {fileID: 2111981976}
   - component: {fileID: 2111981979}
-  - component: {fileID: 2111981980}
   m_Layer: 0
   m_Name: Plane (29)
   m_TagString: Untagged
@@ -36838,23 +36312,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
   distanciaInteracao: 3
   camara: {fileID: 623100068}
---- !u!114 &2111981980
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2111981974}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
-  camara: {fileID: 623100068}
-  sacoSementes: {fileID: 1097895524}
-  pontoSementes: {fileID: 1563985913}
-  distancia: 5
-  distanciaRegresso: 2
 --- !u!1001 &2118474663
 PrefabInstance:
   m_ObjectHideFlags: 0

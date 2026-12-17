@@ -17,54 +17,69 @@ public class SistemaPlantacao : MonoBehaviour
 
     void Update()
     {
-        if (jaPlantado)
+        if (!Input.GetKeyDown(KeyCode.E))
             return;
+
+        Debug.Log("SISTEMA DE PLANTAÇÃO: tecla E detetada!");
+
+        if (jaPlantado)
+        {
+            Debug.Log("Este terreno já foi plantado.");
+            return;
+        }
 
         if (camara == null ||
             sistemaSementes == null ||
             areaPlantacao == null ||
             prefabArvore == null)
-            return;
-
-        // Só permite plantar se estiveres com o saco na mão
-        if (!sistemaSementes.SacoNaMao)
-            return;
-
-        if (Input.GetKeyDown(KeyCode.E))
         {
-            TentarPlantar();
+            Debug.LogError("FALTAM REFERÊNCIAS NO SISTEMA DE PLANTAÇÃO!");
+            return;
         }
-    }
 
-    void TentarPlantar()
-    {
-        Ray raio = new Ray(
-            camara.transform.position,
-            camara.transform.forward
+        if (!sistemaSementes.SacoNaMao)
+        {
+            Debug.Log("O sistema não deteta o saco na mão.");
+            return;
+        }
+
+        Vector3 pontoProximo = areaPlantacao.bounds.ClosestPoint(
+            camara.transform.position
         );
 
-        RaycastHit hit;
+        Vector2 posJogador = new Vector2(
+            camara.transform.position.x,
+            camara.transform.position.z
+        );
 
-        // Confirma que estás a olhar para este quadrado
-        if (areaPlantacao.Raycast(raio, out hit, distanciaInteracao))
+        Vector2 posTerreno = new Vector2(
+            pontoProximo.x,
+            pontoProximo.z
+        );
+
+        float distancia = Vector2.Distance(posJogador, posTerreno);
+
+        Debug.Log("Distância ao terreno: " + distancia);
+
+        if (distancia <= distanciaInteracao)
         {
             PlantarArvores();
+        }
+        else
+        {
+            Debug.Log("Estás demasiado longe do terreno.");
         }
     }
 
     void PlantarArvores()
     {
-        jaPlantado = true;
-
-        // Escolhe aleatoriamente entre 1 e 3 árvores
-        int quantidade = Random.Range(1, 4);
-
         Bounds limites = areaPlantacao.bounds;
 
+        int quantidade = Random.Range(1, 4);
         int arvoresCriadas = 0;
         int tentativas = 0;
 
-        while (arvoresCriadas < quantidade && tentativas < 50)
+        while (arvoresCriadas < quantidade && tentativas < 100)
         {
             tentativas++;
 
@@ -78,29 +93,37 @@ public class SistemaPlantacao : MonoBehaviour
                 limites.max.z - margem
             );
 
-            Ray raioChao = new Ray(
+            Ray raio = new Ray(
                 new Vector3(x, limites.max.y + 10f, z),
                 Vector3.down
             );
 
             RaycastHit hit;
 
-            if (areaPlantacao.Raycast(raioChao, out hit, 30f))
+            if (areaPlantacao.Raycast(raio, out hit, 30f))
             {
-                Vector3 posicao = hit.point;
-
                 Quaternion rotacao = Quaternion.Euler(
                     0f,
                     Random.Range(0f, 360f),
                     0f
                 );
 
-                Instantiate(prefabArvore, posicao, rotacao);
+                Instantiate(prefabArvore, hit.point, rotacao);
 
                 arvoresCriadas++;
             }
         }
 
-        Debug.Log("PLANTAÇÃO CONCLUÍDA! Árvores criadas: " + arvoresCriadas);
+        Debug.Log("ÁRVORES CRIADAS: " + arvoresCriadas);
+
+        if (arvoresCriadas > 0)
+        {
+            jaPlantado = true;
+            Debug.Log("PLANTAÇÃO CONCLUÍDA!");
+        }
+        else
+        {
+            Debug.LogWarning("Não foi possível plantar neste terreno.");
+        }
     }
 }

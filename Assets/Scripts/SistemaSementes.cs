@@ -14,7 +14,11 @@ public class SistemaSementes : MonoBehaviour
 
     private bool sacoNaMao = false;
 
-    public bool SacoNaMao => sacoNaMao;
+    // Permite que o SistemaPlantacao consulte se o saco está na mão
+    public bool SacoNaMao
+    {
+        get { return sacoNaMao; }
+    }
 
     private Vector3 posicaoOriginal;
     private Quaternion rotacaoOriginal;
@@ -33,7 +37,8 @@ public class SistemaSementes : MonoBehaviour
     void Update()
     {
         if (sacoSementes == null ||
-            camara == null || pontoSementes == null)
+            camara == null ||
+            pontoSementes == null)
             return;
 
         if (!sacoNaMao)
@@ -48,7 +53,6 @@ public class SistemaSementes : MonoBehaviour
         }
     }
 
-    // APANHAR SACO
     void ApanharSaco()
     {
         Ray raio = new Ray(
@@ -81,11 +85,11 @@ public class SistemaSementes : MonoBehaviour
                     Quaternion.Euler(0f, 0f, 15f);
 
                 Debug.Log("SACO DE SEMENTES APANHADO!");
+                Debug.Log("ESTADO DO SACO: " + sacoNaMao);
             }
         }
     }
 
-    // LARGAR SACO
     void LargarSaco()
     {
         Vector3 posicaoLargar =
@@ -174,5 +178,7 @@ public class SistemaSementes : MonoBehaviour
             col.enabled = true;
 
         sacoNaMao = false;
+
+        Debug.Log("ESTADO DO SACO: " + sacoNaMao);
     }
 }
