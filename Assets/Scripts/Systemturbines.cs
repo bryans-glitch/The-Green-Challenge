@@ -17,31 +17,42 @@ public class SistemaTurbinas : MonoBehaviour
     private bool aOlharParaSitio;
     private Collider[] colisores;
 
-    private void Start()
+    private void Awake()
     {
         if (camara == null)
         {
             camara = Camera.main;
         }
 
-        if (turbina == null || sitioTurbina == null || pontoDeTransporte == null)
+        // Esconde SEMPRE o que existir, mesmo que falte alguma referência
+        if (turbina != null)
         {
-            Debug.LogError("Faltam referências no SistemaTurbinas!", this);
-            enabled = false;
-            return;
+            colisores = turbina.GetComponentsInChildren<Collider>(true);
+            turbina.SetActive(false);
         }
 
-        colisores = turbina.GetComponentsInChildren<Collider>(true);
+        if (sitioTurbina != null)
+        {
+            sitioTurbina.SetActive(false);
+        }
 
-        // A turbina e o sítio só aparecem quando o jogador recebe a turbina
-        turbina.SetActive(false);
-        sitioTurbina.SetActive(false);
+        if (turbina == null || sitioTurbina == null || pontoDeTransporte == null)
+        {
+            Debug.LogError("Faltam referências no SistemaTurbinas! Preenche todos os campos no Inspector.", this);
+            enabled = false;
+        }
     }
 
-    // Chamar esta função quando o jogador recebe a turbina
+    // Chamado pela caixa de ferramentas depois de o painel ser colocado
     [ContextMenu("Receber turbina (teste)")]
     public void ReceberTurbina()
     {
+        if (colisores == null || turbina == null || sitioTurbina == null || pontoDeTransporte == null)
+        {
+            Debug.LogError("SistemaTurbinas: não é possível receber a turbina, faltam referências.", this);
+            return;
+        }
+
         if (aSegurar || colocada)
         {
             return;
@@ -120,6 +131,16 @@ public class SistemaTurbinas : MonoBehaviour
         aOlharParaSitio = false;
 
         Debug.Log("Turbina colocada!");
+
+        // Avisa o painel de missões: +1 em Panels/Turbines
+        if (MissionManager2.Instance != null)
+        {
+            MissionManager2.Instance.AddProgress(MissionType2.PanelsTurbines);
+        }
+        else
+        {
+            Debug.LogWarning("SistemaTurbinas: não há MissionManager2 na cena, a missão não foi contada.", this);
+        }
     }
 
     private void OnGUI()
