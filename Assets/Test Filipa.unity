@@ -1281,6 +1281,7 @@ GameObject:
   - component: {fileID: 96528084}
   - component: {fileID: 96528083}
   - component: {fileID: 96528082}
+  - component: {fileID: 96528085}
   m_Layer: 0
   m_Name: Plane (16)
   m_TagString: Untagged
@@ -1383,6 +1384,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 96528080}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &96528085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 96528080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &104272857 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7089009384040528571, guid: 02b555da4a5dae24489545111235252f, type: 3}
@@ -2139,6 +2154,7 @@ GameObject:
   - component: {fileID: 132226258}
   - component: {fileID: 132226257}
   - component: {fileID: 132226256}
+  - component: {fileID: 132226259}
   m_Layer: 0
   m_Name: Plane (18)
   m_TagString: Untagged
@@ -2243,6 +2259,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 132226254}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &132226259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 132226254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1 &132411849
 GameObject:
   m_ObjectHideFlags: 0
@@ -2566,6 +2596,7 @@ GameObject:
   - component: {fileID: 141664511}
   - component: {fileID: 141664510}
   - component: {fileID: 141664509}
+  - component: {fileID: 141664512}
   m_Layer: 0
   m_Name: Plane (20)
   m_TagString: Untagged
@@ -2670,6 +2701,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 141664507}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &141664512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 141664507}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &144004939 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4197058723205850771, guid: 7af43ea3c4b34c949806f89c5482c7df, type: 3}
@@ -3802,6 +3847,7 @@ GameObject:
   - component: {fileID: 226372491}
   - component: {fileID: 226372490}
   - component: {fileID: 226372489}
+  - component: {fileID: 226372492}
   m_Layer: 0
   m_Name: Plane (53)
   m_TagString: Untagged
@@ -3907,6 +3953,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 226372487}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &226372492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 226372487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &228020225
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5614,6 +5674,7 @@ GameObject:
   - component: {fileID: 346358487}
   - component: {fileID: 346358486}
   - component: {fileID: 346358485}
+  - component: {fileID: 346358488}
   m_Layer: 0
   m_Name: Plane (33)
   m_TagString: Untagged
@@ -5720,6 +5781,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 346358483}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &346358488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 346358483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &346890047
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5901,6 +5976,7 @@ GameObject:
   - component: {fileID: 364526557}
   - component: {fileID: 364526556}
   - component: {fileID: 364526555}
+  - component: {fileID: 364526558}
   m_Layer: 0
   m_Name: Plane (43)
   m_TagString: Untagged
@@ -6006,6 +6082,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 364526553}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &364526558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 364526553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!114 &365367480
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6415,7 +6505,7 @@ RectTransform:
   m_GameObject: {fileID: 381553234}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 6.156337, y: 3.5756505, z: 1}
+  m_LocalScale: {x: 4.5703273, y: 3.2174776, z: 0.89983}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 132411850}
@@ -6423,7 +6513,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -283, y: 74}
+  m_AnchoredPosition: {x: -608, y: -9}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &381553236
@@ -8277,6 +8367,7 @@ GameObject:
   - component: {fileID: 509366150}
   - component: {fileID: 509366149}
   - component: {fileID: 509366148}
+  - component: {fileID: 509366151}
   m_Layer: 0
   m_Name: Plane (24)
   m_TagString: Untagged
@@ -8380,6 +8471,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 509366146}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &509366151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509366146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &510085138
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9000,7 +9105,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -11.2, y: 16.8}
+  m_AnchoredPosition: {x: -124.9, y: 16.8}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &542976321
@@ -9130,7 +9235,7 @@ RectTransform:
   m_GameObject: {fileID: 545380569}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 5.4483814, y: 4.117744, z: 1}
+  m_LocalScale: {x: 4.7674427, y: 3.5344656, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 542976320}
@@ -9140,7 +9245,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -310, y: 47}
+  m_AnchoredPosition: {x: -604, y: -23}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &545380571
@@ -9755,6 +9860,7 @@ GameObject:
   - component: {fileID: 584283396}
   - component: {fileID: 584283395}
   - component: {fileID: 584283394}
+  - component: {fileID: 584283397}
   m_Layer: 0
   m_Name: Plane (23)
   m_TagString: Untagged
@@ -9857,6 +9963,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 584283392}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &584283397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 584283392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &584622661
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10070,6 +10190,7 @@ GameObject:
   - component: {fileID: 605732983}
   - component: {fileID: 605732982}
   - component: {fileID: 605732981}
+  - component: {fileID: 605732984}
   m_Layer: 0
   m_Name: Plane (15)
   m_TagString: Untagged
@@ -10174,6 +10295,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 605732979}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &605732984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 605732979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &606269094
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10583,6 +10718,7 @@ GameObject:
   - component: {fileID: 634994581}
   - component: {fileID: 634994580}
   - component: {fileID: 634994579}
+  - component: {fileID: 634994582}
   m_Layer: 0
   m_Name: Plane (27)
   m_TagString: Untagged
@@ -10686,6 +10822,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 634994577}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &634994582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 634994577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &638065246
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10772,6 +10922,7 @@ GameObject:
   - component: {fileID: 642588747}
   - component: {fileID: 642588746}
   - component: {fileID: 642588745}
+  - component: {fileID: 642588748}
   m_Layer: 0
   m_Name: Plane (40)
   m_TagString: Untagged
@@ -10875,6 +11026,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 642588743}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &642588748
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 642588743}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1 &643218824
 GameObject:
   m_ObjectHideFlags: 0
@@ -10887,6 +11052,7 @@ GameObject:
   - component: {fileID: 643218828}
   - component: {fileID: 643218827}
   - component: {fileID: 643218826}
+  - component: {fileID: 643218829}
   m_Layer: 0
   m_Name: Plane (35)
   m_TagString: Untagged
@@ -10990,6 +11156,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 643218824}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &643218829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 643218824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &645730488
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11339,6 +11519,7 @@ GameObject:
   - component: {fileID: 658981542}
   - component: {fileID: 658981541}
   - component: {fileID: 658981540}
+  - component: {fileID: 658981543}
   m_Layer: 0
   m_Name: Plane (52)
   m_TagString: Untagged
@@ -11442,6 +11623,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 658981538}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &658981543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 658981538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &660787523
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11511,6 +11706,7 @@ GameObject:
   - component: {fileID: 666601472}
   - component: {fileID: 666601471}
   - component: {fileID: 666601470}
+  - component: {fileID: 666601473}
   m_Layer: 0
   m_Name: Plane (14)
   m_TagString: Untagged
@@ -11614,6 +11810,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 666601468}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &666601473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 666601468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &670842519 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4415611076490568, guid: a57736e3d6e15e54c85ebc423256ee78, type: 3}
@@ -11949,6 +12159,7 @@ GameObject:
   - component: {fileID: 738394267}
   - component: {fileID: 738394266}
   - component: {fileID: 738394265}
+  - component: {fileID: 738394268}
   m_Layer: 0
   m_Name: Plane (26)
   m_TagString: Untagged
@@ -12054,6 +12265,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 738394263}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &738394268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 738394263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &754576020
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12469,6 +12694,7 @@ GameObject:
   - component: {fileID: 777187334}
   - component: {fileID: 777187333}
   - component: {fileID: 777187332}
+  - component: {fileID: 777187335}
   m_Layer: 0
   m_Name: Plane (49)
   m_TagString: Untagged
@@ -12575,6 +12801,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 777187330}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &777187335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 777187330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &779212401
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12819,6 +13059,7 @@ GameObject:
   - component: {fileID: 787973635}
   - component: {fileID: 787973634}
   - component: {fileID: 787973633}
+  - component: {fileID: 787973636}
   m_Layer: 0
   m_Name: Plane (19)
   m_TagString: Untagged
@@ -12920,6 +13161,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 787973631}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &787973636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 787973631}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &791187613
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14104,6 +14359,7 @@ GameObject:
   - component: {fileID: 871469479}
   - component: {fileID: 871469478}
   - component: {fileID: 871469477}
+  - component: {fileID: 871469480}
   m_Layer: 0
   m_Name: Plane (13)
   m_TagString: Untagged
@@ -14206,6 +14462,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 871469475}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &871469480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 871469475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &873011037
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15368,6 +15638,7 @@ GameObject:
   - component: {fileID: 921726051}
   - component: {fileID: 921726050}
   - component: {fileID: 921726049}
+  - component: {fileID: 921726052}
   m_Layer: 0
   m_Name: Plane (25)
   m_TagString: Untagged
@@ -15474,6 +15745,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 921726047}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &921726052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 921726047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1 &932844756
 GameObject:
   m_ObjectHideFlags: 0
@@ -15486,6 +15771,7 @@ GameObject:
   - component: {fileID: 932844760}
   - component: {fileID: 932844759}
   - component: {fileID: 932844758}
+  - component: {fileID: 932844761}
   m_Layer: 0
   m_Name: Plane (38)
   m_TagString: Untagged
@@ -15592,6 +15878,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 932844756}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &932844761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932844756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &939252603
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15898,6 +16198,7 @@ GameObject:
   - component: {fileID: 956132611}
   - component: {fileID: 956132610}
   - component: {fileID: 956132609}
+  - component: {fileID: 956132612}
   m_Layer: 0
   m_Name: Plane (12)
   m_TagString: Untagged
@@ -16002,6 +16303,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 956132607}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &956132612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 956132607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &959209271 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4632176470643508, guid: 8ffb090af6d552c4791226a43d0b4daf, type: 3}
@@ -17158,6 +17473,7 @@ GameObject:
   - component: {fileID: 1050907211}
   - component: {fileID: 1050907210}
   - component: {fileID: 1050907209}
+  - component: {fileID: 1050907212}
   m_Layer: 0
   m_Name: Plane (17)
   m_TagString: Untagged
@@ -17262,6 +17578,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1050907207}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1050907212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1050907207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1050984555
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17331,6 +17661,7 @@ GameObject:
   - component: {fileID: 1053648410}
   - component: {fileID: 1053648409}
   - component: {fileID: 1053648408}
+  - component: {fileID: 1053648411}
   m_Layer: 0
   m_Name: Plane (37)
   m_TagString: Untagged
@@ -17436,6 +17767,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1053648406}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1053648411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1053648406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &1060914235 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8871270742921948438, guid: 02b5cf77c27b0834786f65936a07cdfb, type: 3}
@@ -17527,6 +17872,7 @@ GameObject:
   - component: {fileID: 1070192221}
   - component: {fileID: 1070192220}
   - component: {fileID: 1070192219}
+  - component: {fileID: 1070192222}
   m_Layer: 0
   m_Name: Plane (39)
   m_TagString: Untagged
@@ -17632,6 +17978,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1070192217}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1070192222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1070192217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1075129855
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18206,6 +18566,7 @@ GameObject:
   - component: {fileID: 1099772198}
   - component: {fileID: 1099772197}
   - component: {fileID: 1099772196}
+  - component: {fileID: 1099772199}
   m_Layer: 0
   m_Name: Plane (34)
   m_TagString: Untagged
@@ -18311,6 +18672,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1099772194}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1099772199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099772194}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &1100829549 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4415611076490568, guid: a57736e3d6e15e54c85ebc423256ee78, type: 3}
@@ -20254,6 +20629,7 @@ GameObject:
   - component: {fileID: 1225548773}
   - component: {fileID: 1225548772}
   - component: {fileID: 1225548771}
+  - component: {fileID: 1225548774}
   m_Layer: 0
   m_Name: Plane (44)
   m_TagString: Untagged
@@ -20360,6 +20736,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1225548769}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1225548774
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1225548769}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1 &1230110611
 GameObject:
   m_ObjectHideFlags: 0
@@ -20372,6 +20762,7 @@ GameObject:
   - component: {fileID: 1230110615}
   - component: {fileID: 1230110614}
   - component: {fileID: 1230110613}
+  - component: {fileID: 1230110616}
   m_Layer: 0
   m_Name: Plane (30)
   m_TagString: Untagged
@@ -20474,6 +20865,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1230110611}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1230110616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1230110611}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1233964589
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21498,7 +21903,6 @@ Transform:
   - {fileID: 1848430315}
   - {fileID: 777187331}
   - {fileID: 1376574424}
-  - {fileID: 1676132705}
   - {fileID: 658981539}
   - {fileID: 226372488}
   - {fileID: 364526554}
@@ -21862,6 +22266,7 @@ GameObject:
   - component: {fileID: 1318777728}
   - component: {fileID: 1318777727}
   - component: {fileID: 1318777726}
+  - component: {fileID: 1318777729}
   m_Layer: 0
   m_Name: Plane (22)
   m_TagString: Untagged
@@ -21968,6 +22373,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1318777724}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1318777729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1318777724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1319175721
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22964,6 +23383,7 @@ GameObject:
   - component: {fileID: 1376574427}
   - component: {fileID: 1376574426}
   - component: {fileID: 1376574425}
+  - component: {fileID: 1376574428}
   m_Layer: 0
   m_Name: Plane (50)
   m_TagString: Untagged
@@ -23069,6 +23489,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1376574423}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1376574428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1376574423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &1380539744 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7810811430698677465, guid: 55df7203b7aeafa40b514e8aff286747, type: 3}
@@ -24710,6 +25144,7 @@ GameObject:
   - component: {fileID: 1465700904}
   - component: {fileID: 1465700903}
   - component: {fileID: 1465700902}
+  - component: {fileID: 1465700905}
   m_Layer: 0
   m_Name: Plane (36)
   m_TagString: Untagged
@@ -24813,6 +25248,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1465700900}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1465700905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1465700900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1 &1467788840
 GameObject:
   m_ObjectHideFlags: 0
@@ -25392,6 +25841,7 @@ GameObject:
   - component: {fileID: 1514828447}
   - component: {fileID: 1514828446}
   - component: {fileID: 1514828445}
+  - component: {fileID: 1514828448}
   m_Layer: 0
   m_Name: Plane (46)
   m_TagString: Untagged
@@ -25495,6 +25945,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1514828443}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1514828448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1514828443}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1517488232
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25748,6 +26212,7 @@ GameObject:
   - component: {fileID: 1536905574}
   - component: {fileID: 1536905573}
   - component: {fileID: 1536905572}
+  - component: {fileID: 1536905575}
   m_Layer: 0
   m_Name: Plane (31)
   m_TagString: Untagged
@@ -25853,6 +26318,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1536905570}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1536905575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536905570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1537287786
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26448,6 +26927,7 @@ GameObject:
   - component: {fileID: 1592284224}
   - component: {fileID: 1592284223}
   - component: {fileID: 1592284222}
+  - component: {fileID: 1592284225}
   m_Layer: 0
   m_Name: Plane (32)
   m_TagString: Untagged
@@ -26553,6 +27033,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1592284220}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1592284225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592284220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1597689186
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26711,6 +27205,7 @@ GameObject:
   - component: {fileID: 1613162171}
   - component: {fileID: 1613162170}
   - component: {fileID: 1613162169}
+  - component: {fileID: 1613162172}
   m_Layer: 0
   m_Name: Plane (41)
   m_TagString: Untagged
@@ -26815,6 +27310,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1613162167}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1613162172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613162167}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &1615098505 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4866302517772128123, guid: 4c074936fa0a27f4fb3445245f804e8d, type: 3}
@@ -27396,6 +27905,7 @@ GameObject:
   - component: {fileID: 1639426982}
   - component: {fileID: 1639426981}
   - component: {fileID: 1639426980}
+  - component: {fileID: 1639426983}
   m_Layer: 0
   m_Name: Plane (28)
   m_TagString: Untagged
@@ -27501,6 +28011,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1639426978}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1639426983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1639426978}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!114 &1639849306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28107,6 +28631,7 @@ GameObject:
   - component: {fileID: 1671519028}
   - component: {fileID: 1671519027}
   - component: {fileID: 1671519026}
+  - component: {fileID: 1671519029}
   m_Layer: 0
   m_Name: Plane (45)
   m_TagString: Untagged
@@ -28212,119 +28737,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1671519024}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1676132704
-GameObject:
+--- !u!114 &1671519029
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1676132705}
-  - component: {fileID: 1676132708}
-  - component: {fileID: 1676132707}
-  - component: {fileID: 1676132706}
-  m_Layer: 0
-  m_Name: Plane (51)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1676132705
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1676132704}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.0061613917, z: -0, w: 0.9999811}
-  m_LocalPosition: {x: -10.875011, y: 0, z: 12.833109}
-  m_LocalScale: {x: 0.32866007, y: 0.32865998, z: 0.32866007}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1274853670}
-  m_LocalEulerAnglesHint: {x: 0, y: -32.897, z: 0}
---- !u!64 &1676132706
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1676132704}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
+  m_GameObject: {fileID: 1671519024}
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
---- !u!23 &1676132707
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1676132704}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 172dbaa57a3f26e4ba90e2acc6e04bcc, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1676132708
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1676132704}
-  m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!4 &1679555147 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4197058723205850771, guid: 7af43ea3c4b34c949806f89c5482c7df, type: 3}
@@ -31783,6 +32209,7 @@ GameObject:
   - component: {fileID: 1848430318}
   - component: {fileID: 1848430317}
   - component: {fileID: 1848430316}
+  - component: {fileID: 1848430319}
   m_Layer: 0
   m_Name: Plane (47)
   m_TagString: Untagged
@@ -31888,6 +32315,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1848430314}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1848430319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1848430314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1854770334
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33380,6 +33821,7 @@ GameObject:
   - component: {fileID: 1978036320}
   - component: {fileID: 1978036319}
   - component: {fileID: 1978036318}
+  - component: {fileID: 1978036321}
   m_Layer: 0
   m_Name: Plane (54)
   m_TagString: Untagged
@@ -33485,6 +33927,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1978036316}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1978036321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1978036316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &1980630948
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35161,6 +35617,7 @@ GameObject:
   - component: {fileID: 2076044392}
   - component: {fileID: 2076044391}
   - component: {fileID: 2076044390}
+  - component: {fileID: 2076044393}
   m_Layer: 0
   m_Name: Plane (21)
   m_TagString: Untagged
@@ -35267,6 +35724,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2076044388}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &2076044393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2076044388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1 &2077148074
 GameObject:
   m_ObjectHideFlags: 0
@@ -35570,6 +36041,7 @@ GameObject:
   - component: {fileID: 2111981978}
   - component: {fileID: 2111981977}
   - component: {fileID: 2111981976}
+  - component: {fileID: 2111981979}
   m_Layer: 0
   m_Name: Plane (29)
   m_TagString: Untagged
@@ -35674,6 +36146,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2111981974}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &2111981979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2111981974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db003178aeaf98d40976635c2cd5db7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaLimpeza
+  distanciaInteracao: 3
+  camara: {fileID: 623100068}
 --- !u!1001 &2118474663
 PrefabInstance:
   m_ObjectHideFlags: 0

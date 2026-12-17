@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using TMPro;
 
@@ -70,7 +69,7 @@ machado.transform.localPosition =
 
     // Rotação do machado na mão
     machado.transform.localRotation =
-    Quaternion.Euler(75f, 25f, 0f);
+    Quaternion.Euler(35f, 55f, 0f);
     
 }
 }
