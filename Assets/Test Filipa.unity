@@ -10613,6 +10613,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 9005220659476430818, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1526141020}
+    - targetCorrespondingSourceObject: {fileID: 9005220659476430818, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1563985913}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
 --- !u!20 &623100068 stripped
@@ -13985,6 +13988,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       insertIndex: -1
       addedObject: {fileID: 853642999}
+    - targetCorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 853643003}
   m_SourcePrefab: {fileID: 100100000, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
 --- !u!4 &853642989 stripped
 Transform:
@@ -14070,6 +14076,22 @@ MonoBehaviour:
   mensagemMachado: {fileID: 0}
   distanciaMachado: 2.5
   escalaNaMao: {x: 1, y: 1, z: 1}
+--- !u!114 &853643003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 853642990}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cb97061c5896fe409f622c064ac2977, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaSementes
+  camara: {fileID: 623100068}
+  sacoSementes: {fileID: 1097895524}
+  pontoSementes: {fileID: 1563985913}
+  distancia: 5
 --- !u!4 &857792424 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5143300145124512265, guid: 7cbfca16bb4ef3544a79eea0366c4781, type: 3}
@@ -18549,6 +18571,11 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 2897134362836896541, guid: e326a3406e74f4c4b9b5153f072a4207, type: 3}
+--- !u!1 &1097895524 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 740135015118879361, guid: 49b892deb36e55848b707c60f1aadfc8, type: 3}
+  m_PrefabInstance: {fileID: 1482479958}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1098608391 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9088922286311796556, guid: f6840d4e1a9af3241b8f76cbdf4650c6, type: 3}
@@ -25506,13 +25533,37 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 740135015118879361, guid: 49b892deb36e55848b707c60f1aadfc8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1482479963}
   m_SourcePrefab: {fileID: 100100000, guid: 49b892deb36e55848b707c60f1aadfc8, type: 3}
 --- !u!4 &1482479959 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 76187855500435515, guid: 49b892deb36e55848b707c60f1aadfc8, type: 3}
   m_PrefabInstance: {fileID: 1482479958}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1482479963
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097895524}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.8405646, y: 0.65027446, z: 0.8405646}
+  m_Center: {x: 0, y: 0.32513723, z: 0}
 --- !u!4 &1494951414 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7089009384040528571, guid: 02b555da4a5dae24489545111235252f, type: 3}
@@ -26542,6 +26593,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 78d28c7450f1be2458ec031eac396d1a, type: 3}
+--- !u!1 &1563985912
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1563985913}
+  m_Layer: 0
+  m_Name: PontoSementes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1563985913
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1563985912}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 623100069}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1566477337
 PrefabInstance:
   m_ObjectHideFlags: 0
