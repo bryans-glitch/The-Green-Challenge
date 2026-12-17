@@ -65,11 +65,12 @@ public class SistemaMachado : MonoBehaviour
 
       // Posição do machado na mão
 machado.transform.localPosition =
-    new Vector3(-0.25f, -0.45f, 0.6f);
+    new Vector3(0.25f, -0.45f, 0.6f);
 
     // Rotação do machado na mão
     machado.transform.localRotation =
-    Quaternion.Euler(35f, 55f, 0f);
+    Quaternion.Euler(0f, 75f, -75f);
     
 }
+
 }
