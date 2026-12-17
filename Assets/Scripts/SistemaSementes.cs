@@ -14,11 +14,11 @@ public class SistemaSementes : MonoBehaviour
 
     private bool sacoNaMao = false;
 
-    // Permite que o SistemaPlantacao consulte se o saco está na mão
-    public bool SacoNaMao
-    {
-        get { return sacoNaMao; }
-    }
+    public bool SacoNaMao => sacoNaMao;
+
+    public static bool SacoNaMaoGlobal { get; private set; }
+
+    public static int FrameApanhouSaco { get; private set; } = -1;
 
     private Vector3 posicaoOriginal;
     private Quaternion rotacaoOriginal;
@@ -26,6 +26,9 @@ public class SistemaSementes : MonoBehaviour
 
     void Start()
     {
+        SacoNaMaoGlobal = false;
+        FrameApanhouSaco = -1;
+
         if (sacoSementes != null)
         {
             posicaoOriginal = sacoSementes.transform.position;
@@ -68,6 +71,9 @@ public class SistemaSementes : MonoBehaviour
                 hit.collider.transform.IsChildOf(sacoSementes.transform))
             {
                 sacoNaMao = true;
+                SacoNaMaoGlobal = true;
+
+                FrameApanhouSaco = Time.frameCount;
 
                 Collider[] colisores =
                     sacoSementes.GetComponentsInChildren<Collider>();
@@ -76,6 +82,7 @@ public class SistemaSementes : MonoBehaviour
                     col.enabled = false;
 
                 sacoSementes.transform.SetParent(pontoSementes, false);
+
                 sacoSementes.transform.localScale = Vector3.one;
 
                 sacoSementes.transform.localPosition =
@@ -85,7 +92,7 @@ public class SistemaSementes : MonoBehaviour
                     Quaternion.Euler(0f, 0f, 15f);
 
                 Debug.Log("SACO DE SEMENTES APANHADO!");
-                Debug.Log("ESTADO DO SACO: " + sacoNaMao);
+                Debug.Log("ESTADO DO SACO: " + SacoNaMaoGlobal);
             }
         }
     }
@@ -178,7 +185,8 @@ public class SistemaSementes : MonoBehaviour
             col.enabled = true;
 
         sacoNaMao = false;
+        SacoNaMaoGlobal = false;
 
-        Debug.Log("ESTADO DO SACO: " + sacoNaMao);
+        Debug.Log("ESTADO DO SACO: " + SacoNaMaoGlobal);
     }
 }
