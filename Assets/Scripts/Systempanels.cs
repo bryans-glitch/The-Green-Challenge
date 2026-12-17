@@ -17,31 +17,48 @@ public class SistemaPaineis : MonoBehaviour
     private bool aOlharParaSitio;
     private Collider[] colisores;
 
-    private void Start()
+    // Permite a outros scripts saber se o painel já foi colocado
+    public bool PainelColocado
+    {
+        get { return colocado; }
+    }
+
+    private void Awake()
     {
         if (camara == null)
         {
             camara = Camera.main;
         }
 
-        if (painelSolar == null || sitioPainel == null || pontoDeTransporte == null)
+        // Esconde SEMPRE o que existir, mesmo que falte alguma referência
+        if (painelSolar != null)
         {
-            Debug.LogError("Faltam referências no SistemaPaineis!", this);
-            enabled = false;
-            return;
+            colisores = painelSolar.GetComponentsInChildren<Collider>(true);
+            painelSolar.SetActive(false);
         }
 
-        colisores = painelSolar.GetComponentsInChildren<Collider>(true);
+        if (sitioPainel != null)
+        {
+            sitioPainel.SetActive(false);
+        }
 
-        // O painel e o sítio só aparecem quando o jogador recebe o painel
-        painelSolar.SetActive(false);
-        sitioPainel.SetActive(false);
+        if (painelSolar == null || sitioPainel == null || pontoDeTransporte == null)
+        {
+            Debug.LogError("Faltam referências no SistemaPaineis! Preenche todos os campos no Inspector.", this);
+            enabled = false;
+        }
     }
 
-    // Chamar esta função quando o jogador recebe o painel
+    // Chamado pela caixa de ferramentas quando o jogador a abre
     [ContextMenu("Receber painel (teste)")]
     public void ReceberPainel()
     {
+        if (colisores == null || painelSolar == null || sitioPainel == null || pontoDeTransporte == null)
+        {
+            Debug.LogError("SistemaPaineis: não é possível receber o painel, faltam referências.", this);
+            return;
+        }
+
         if (aSegurar || colocado)
         {
             return;
@@ -124,6 +141,16 @@ public class SistemaPaineis : MonoBehaviour
         aOlharParaSitio = false;
 
         Debug.Log("Painel solar colocado!");
+
+        // Avisa o painel de missões: +1 em Panels/Turbines
+        if (MissionManager2.Instance != null)
+        {
+            MissionManager2.Instance.AddProgress(MissionType2.PanelsTurbines);
+        }
+        else
+        {
+            Debug.LogWarning("SistemaPaineis: não há MissionManager2 na cena, a missão não foi contada.", this);
+        }
     }
 
     private void OnGUI()
