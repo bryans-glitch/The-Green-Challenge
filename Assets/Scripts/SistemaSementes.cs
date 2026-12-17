@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class SistemaSementes : MonoBehaviour
@@ -12,6 +13,8 @@ public class SistemaSementes : MonoBehaviour
     public float distanciaRegresso = 2f;
 
     private bool sacoNaMao = false;
+
+    public bool SacoNaMao => sacoNaMao;
 
     private Vector3 posicaoOriginal;
     private Quaternion rotacaoOriginal;
@@ -69,8 +72,13 @@ public class SistemaSementes : MonoBehaviour
                     col.enabled = false;
 
                 sacoSementes.transform.SetParent(pontoSementes, false);
-                sacoSementes.transform.localPosition = Vector3.zero;
-                sacoSementes.transform.localRotation = Quaternion.identity;
+                sacoSementes.transform.localScale = Vector3.one;
+
+                sacoSementes.transform.localPosition =
+                    new Vector3(0.45f, -0.45f, 1.5f);
+
+                sacoSementes.transform.localRotation =
+                    Quaternion.Euler(0f, 0f, 15f);
 
                 Debug.Log("SACO DE SEMENTES APANHADO!");
             }
@@ -81,11 +89,10 @@ public class SistemaSementes : MonoBehaviour
     void LargarSaco()
     {
         Vector3 posicaoLargar =
-    camara.transform.position
-    + camara.transform.forward * 0.8f
-    + camara.transform.right * 0.7f;;
+            camara.transform.position
+            + camara.transform.forward * 0.8f
+            + camara.transform.right * 0.7f;
 
-        // Procura o chão
         RaycastHit[] hits = Physics.RaycastAll(
             posicaoLargar + Vector3.up * 10f,
             Vector3.down,
@@ -122,12 +129,9 @@ public class SistemaSementes : MonoBehaviour
         }
 
         sacoSementes.transform.SetParent(null);
-
-        // Mantém a rotação original para o saco ficar direito
         sacoSementes.transform.rotation = rotacaoOriginal;
         sacoSementes.transform.position = posicaoLargar;
 
-        // Verifica se está perto da posição original
         float distanciaOriginal = Vector3.Distance(
             posicaoLargar,
             posicaoOriginal
@@ -143,7 +147,6 @@ public class SistemaSementes : MonoBehaviour
         }
         else
         {
-            // Corrige a altura para a base ficar no chão
             Renderer[] renderizadores =
                 sacoSementes.GetComponentsInChildren<Renderer>();
 
@@ -164,7 +167,6 @@ public class SistemaSementes : MonoBehaviour
             Debug.Log("SACO LARGADO NO CHÃO!");
         }
 
-        // Reativa os colisores
         Collider[] colisores =
             sacoSementes.GetComponentsInChildren<Collider>();
 
