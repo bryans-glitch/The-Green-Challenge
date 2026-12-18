@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -13,11 +14,28 @@ public class MenuController : MonoBehaviour
     [Header("Cena do Nivel 1")]
     [SerializeField] private string firstLevelSceneName = "Test Filipa";
 
+    [Header("Musica do Menu")]
+    [SerializeField] private AudioSource musicSource;
+    [SerializeField] private AudioClip menuMusic;
+
     private void Start()
     {
         Debug.Log("MenuController Start a correr");
 
-        // Ao arrancar: menu principal visivel, paineis escondidos
+        // Configurar e iniciar música
+        if (musicSource != null && menuMusic != null)
+        {
+            musicSource.clip = menuMusic;
+            musicSource.loop = true;
+            musicSource.playOnAwake = false;
+            musicSource.volume = 0.5f;
+            musicSource.Play();
+        }
+        else
+        {
+            Debug.LogWarning("Falta configurar a música do menu!");
+        }
+
         ShowMainMenu();
     }
 
@@ -47,8 +65,6 @@ public class MenuController : MonoBehaviour
         SetMainMenuActive(false);
         storyPanel.SetActive(true);
         howToPlayPanel.SetActive(false);
-
-        Debug.Log("Story panel ativo: " + storyPanel.activeSelf);
     }
 
     // Botao HOW TO PLAY
@@ -59,8 +75,6 @@ public class MenuController : MonoBehaviour
         SetMainMenuActive(false);
         howToPlayPanel.SetActive(true);
         storyPanel.SetActive(false);
-
-        Debug.Log("HowToPlay panel ativo: " + howToPlayPanel.activeSelf);
     }
 
     // Botao BACK TO MENU

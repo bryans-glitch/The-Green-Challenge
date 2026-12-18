@@ -11,6 +11,10 @@ public class PlantingInteractor : MonoBehaviour
     [Header("Interaction")]
     public float interactionDistance = 4f;
 
+    [Header("Planting Sound")]
+    public AudioSource audioSource;
+    public AudioClip plantingSound;
+
     private SeedBag currentBag;
     private SoilPlot currentSoil;
 
@@ -24,6 +28,9 @@ public class PlantingInteractor : MonoBehaviour
 
         if (seedInventory == null)
             seedInventory = FindFirstObjectByType<SeedInventory>();
+
+        if (audioSource == null)
+            audioSource = GetComponent<AudioSource>();
     }
 
     private void Update()
@@ -57,7 +64,19 @@ public class PlantingInteractor : MonoBehaviour
                     if (seedInventory != null &&
                         seedInventory.hasSelectedSeed)
                     {
-                        currentSoil.TryPlant(seedInventory.selectedSeed);
+                        bool podePlantar =
+                            seedInventory.selectedSeed == currentSoil.soilCropType &&
+                            currentSoil.CanPlant();
+
+                        if (podePlantar)
+                        {
+                            currentSoil.TryPlant(seedInventory.selectedSeed);
+
+                            if (audioSource != null && plantingSound != null)
+                            {
+                                audioSource.PlayOneShot(plantingSound);
+                            }
+                        }
                     }
                     else
                     {
