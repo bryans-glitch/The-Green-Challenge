@@ -7,13 +7,11 @@ public class CaixaFerramentas : MonoBehaviour
     [Header("Referências")]
     public Camera camara;
     public SistemaPaineis sistemaPaineis;
-    public SistemaTurbinas sistemaTurbinas;
 
     [Header("Configurações")]
     public float distancia = 3f;
 
     private bool aberta;
-    private bool turbinaEntregue;
     private bool aOlharParaCaixa;
 
     private void Start()
@@ -21,9 +19,13 @@ public class CaixaFerramentas : MonoBehaviour
         if (camara == null)
             camara = Camera.main;
 
-        if (sistemaPaineis == null || sistemaTurbinas == null)
+        if (camara == null || sistemaPaineis == null)
         {
-            Debug.LogError("Faltam referências na CaixaFerramentas!", this);
+            Debug.LogError(
+                "Faltam referências na CaixaFerramentas!",
+                this
+            );
+
             enabled = false;
         }
     }
@@ -33,15 +35,7 @@ public class CaixaFerramentas : MonoBehaviour
         aOlharParaCaixa = false;
 
         if (aberta)
-        {
-            if (!turbinaEntregue && sistemaPaineis.PainelColocado)
-            {
-                turbinaEntregue = true;
-                sistemaTurbinas.ReceberTurbina();
-            }
-
             return;
-        }
 
         Ray raio = new Ray(
             camara.transform.position,
@@ -64,11 +58,11 @@ public class CaixaFerramentas : MonoBehaviour
 
         aOlharParaCaixa = true;
 
-        bool carregouE = Keyboard.current != null &&
-            Keyboard.current.eKey.wasPressedThisFrame;
-
-        if (carregouE)
+        if (Keyboard.current != null &&
+            Keyboard.current.eKey.wasPressedThisFrame)
+        {
             AbrirCaixa();
+        }
     }
 
     private void AbrirCaixa()
@@ -93,7 +87,12 @@ public class CaixaFerramentas : MonoBehaviour
         estilo.alignment = TextAnchor.MiddleCenter;
 
         GUI.Label(
-            new Rect(0, Screen.height * 0.65f, Screen.width, 40),
+            new Rect(
+                0,
+                Screen.height * 0.65f,
+                Screen.width,
+                40
+            ),
             "Press E to build a Solar Panel",
             estilo
         );

@@ -1,10 +1,11 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
 public enum MissionType2
 {
-    PanelsTurbines,
+    SolarPanel,
     Garden,
     Tree
 }
@@ -14,27 +15,35 @@ public class MissionManager2 : MonoBehaviour
     public static MissionManager2 Instance { get; private set; }
 
     [Header("Objetivos")]
-    [SerializeField] private int panelsTurbinesGoal = 2;
+    [SerializeField] private int solarPanelGoal = 1;
     [SerializeField] private int gardenGoal = 4;
     [SerializeField] private int treeGoal = 1;
 
     [Header("Textos (TextMeshPro)")]
-    [SerializeField] private TMP_Text panelsTurbinesText;
+    [SerializeField] private TMP_Text solarPanelText;
     [SerializeField] private TMP_Text gardenText;
     [SerializeField] private TMP_Text treeText;
 
     [Header("Barra de progresso")]
     [SerializeField] private Image progressFill;
 
-    private int panelsTurbines;
+    private int solarPanel;
     private int garden;
     private int tree;
+
     private bool jaCompletou;
 
     public event System.Action OnAllMissionsCompleted;
 
     private void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Debug.LogWarning("Já existe outro MissionManager2 na cena!");
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
     }
 
@@ -47,9 +56,17 @@ public class MissionManager2 : MonoBehaviour
     {
         switch (type)
         {
-            case MissionType2.PanelsTurbines: panelsTurbines = Mathf.Min(panelsTurbines + 1, panelsTurbinesGoal); break;
-            case MissionType2.Garden: garden = Mathf.Min(garden + 1, gardenGoal); break;
-            case MissionType2.Tree: tree = Mathf.Min(tree + 1, treeGoal); break;
+            case MissionType2.SolarPanel:
+                solarPanel = Mathf.Min(solarPanel + 1, solarPanelGoal);
+                break;
+
+            case MissionType2.Garden:
+                garden = Mathf.Min(garden + 1, gardenGoal);
+                break;
+
+            case MissionType2.Tree:
+                tree = Mathf.Min(tree + 1, treeGoal);
+                break;
         }
 
         UpdateUI();
@@ -60,42 +77,67 @@ public class MissionManager2 : MonoBehaviour
     {
         switch (type)
         {
-            case MissionType2.PanelsTurbines: panelsTurbines = Mathf.Max(panelsTurbines - 1, 0); break;
-            case MissionType2.Garden: garden = Mathf.Max(garden - 1, 0); break;
-            case MissionType2.Tree: tree = Mathf.Max(tree - 1, 0); break;
+            case MissionType2.SolarPanel:
+                solarPanel = Mathf.Max(solarPanel - 1, 0);
+                break;
+
+            case MissionType2.Garden:
+                garden = Mathf.Max(garden - 1, 0);
+                break;
+
+            case MissionType2.Tree:
+                tree = Mathf.Max(tree - 1, 0);
+                break;
         }
 
         UpdateUI();
+
+        if (solarPanel < solarPanelGoal ||
+            garden < gardenGoal ||
+            tree < treeGoal)
+        {
+            jaCompletou = false;
+        }
     }
 
     private void UpdateUI()
     {
-        if (panelsTurbinesText != null) panelsTurbinesText.text = panelsTurbines + "/" + panelsTurbinesGoal;
-        if (gardenText != null) gardenText.text = garden + "/" + gardenGoal;
-        if (treeText != null) treeText.text = tree + "/" + treeGoal;
+        if (solarPanelText != null)
+            solarPanelText.text = solarPanel + "/" + solarPanelGoal;
 
-        int total = panelsTurbinesGoal + gardenGoal + treeGoal;
-        int feito = panelsTurbines + garden + tree;
+        if (gardenText != null)
+            gardenText.text = garden + "/" + gardenGoal;
 
-        if (progressFill != null)
-        {
+        if (treeText != null)
+            treeText.text = tree + "/" + treeGoal;
+
+        int total = solarPanelGoal + gardenGoal + treeGoal;
+        int feito = solarPanel + garden + tree;
+
+        if (progressFill != null && total > 0)
             progressFill.fillAmount = (float)feito / total;
-        }
     }
 
     private void VerificarFim()
     {
-        if (jaCompletou) return;
+        if (jaCompletou)
+            return;
 
-        if (panelsTurbines >= panelsTurbinesGoal && garden >= gardenGoal && tree >= treeGoal)
+        if (solarPanel >= solarPanelGoal &&
+            garden >= gardenGoal &&
+            tree >= treeGoal)
         {
             jaCompletou = true;
-            Debug.Log("Todas as missoes do nivel 2 concluidas!");
 
-            if (OnAllMissionsCompleted != null)
-            {
-                OnAllMissionsCompleted();
-            }
+            Debug.Log("Todas as missoes do nivel concluidas!");
+
+            OnAllMissionsCompleted?.Invoke();
         }
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
     }
 }

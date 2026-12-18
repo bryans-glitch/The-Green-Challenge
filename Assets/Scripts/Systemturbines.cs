@@ -56,7 +56,6 @@ public class SistemaTurbinas : MonoBehaviour
         turbina.SetActive(true);
         sitioTurbina.SetActive(true);
 
-        // Desativar física durante o transporte.
         foreach (Collider col in colisores)
             col.enabled = false;
 
@@ -109,20 +108,16 @@ public class SistemaTurbinas : MonoBehaviour
 
     private void ColocarTurbina()
     {
-        // Guardar a posição EXATA do indicador verde.
         Vector3 posicaoFinal = sitioTurbina.transform.position;
         Quaternion rotacaoFinal = sitioTurbina.transform.rotation;
 
-        // Separar completamente a turbina do ponto de transporte.
         turbina.transform.SetParent(null);
 
-        // Aplicar posição e rotação do indicador.
         turbina.transform.SetPositionAndRotation(
             posicaoFinal,
             rotacaoFinal
         );
 
-        // Manter a física controlada.
         foreach (Rigidbody rb in rigidbodies)
         {
             rb.linearVelocity = Vector3.zero;
@@ -140,21 +135,9 @@ public class SistemaTurbinas : MonoBehaviour
         colocada = true;
         aOlharParaSitio = false;
 
-        Debug.Log("Turbina colocada na posição independente!");
-
-        if (MissionManager2.Instance != null)
-        {
-            MissionManager2.Instance.AddProgress(
-                MissionType2.PanelsTurbines
-            );
-        }
-        else
-        {
-            Debug.LogWarning(
-                "Não existe MissionManager2 na cena.",
-                this
-            );
-        }
+        Debug.Log("Turbina colocada!");
+        
+        // Não adiciona progresso às missões.
     }
 
     private void OnGUI()

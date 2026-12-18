@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -15,9 +16,9 @@ public class SistemaPaineis : MonoBehaviour
     private bool aSegurar;
     private bool colocado;
     private bool aOlharParaSitio;
+
     private Collider[] colisores;
 
-    // Permite a outros scripts saber se o painel já foi colocado
     public bool PainelColocado
     {
         get { return colocado; }
@@ -26,11 +27,8 @@ public class SistemaPaineis : MonoBehaviour
     private void Awake()
     {
         if (camara == null)
-        {
             camara = Camera.main;
-        }
 
-        // Esconde SEMPRE o que existir, mesmo que falte alguma referência
         if (painelSolar != null)
         {
             colisores = painelSolar.GetComponentsInChildren<Collider>(true);
@@ -38,45 +36,40 @@ public class SistemaPaineis : MonoBehaviour
         }
 
         if (sitioPainel != null)
-        {
             sitioPainel.SetActive(false);
-        }
 
-        if (painelSolar == null || sitioPainel == null || pontoDeTransporte == null)
+        if (painelSolar == null ||
+            sitioPainel == null ||
+            pontoDeTransporte == null ||
+            camara == null)
         {
-            Debug.LogError("Faltam referências no SistemaPaineis! Preenche todos os campos no Inspector.", this);
+            Debug.LogError(
+                "Faltam referências no SistemaPaineis!",
+                this
+            );
+
             enabled = false;
         }
     }
 
-    // Chamado pela caixa de ferramentas quando o jogador a abre
     [ContextMenu("Receber painel (teste)")]
     public void ReceberPainel()
     {
-        if (colisores == null || painelSolar == null || sitioPainel == null || pontoDeTransporte == null)
-        {
-            Debug.LogError("SistemaPaineis: não é possível receber o painel, faltam referências.", this);
+        if (colisores == null || colocado || aSegurar)
             return;
-        }
-
-        if (aSegurar || colocado)
-        {
-            return;
-        }
 
         painelSolar.SetActive(true);
         sitioPainel.SetActive(true);
 
         foreach (Collider col in colisores)
-        {
             col.enabled = false;
-        }
 
         painelSolar.transform.SetParent(pontoDeTransporte);
         painelSolar.transform.localPosition = Vector3.zero;
         painelSolar.transform.localRotation = Quaternion.identity;
 
         aSegurar = true;
+
         Debug.Log("Painel solar recebido!");
     }
 
@@ -85,9 +78,7 @@ public class SistemaPaineis : MonoBehaviour
         aOlharParaSitio = false;
 
         if (!aSegurar)
-        {
             return;
-        }
 
         Ray raio = new Ray(
             camara.transform.position,
@@ -99,24 +90,19 @@ public class SistemaPaineis : MonoBehaviour
             out RaycastHit hit,
             distancia,
             Physics.DefaultRaycastLayers,
-            QueryTriggerInteraction.Collide);
-
-        bool carregouE = Keyboard.current != null &&
-            Keyboard.current.eKey.wasPressedThisFrame;
+            QueryTriggerInteraction.Collide
+        );
 
         if (!acertou)
-        {
             return;
-        }
 
         if (!hit.collider.transform.IsChildOf(sitioPainel.transform))
-        {
             return;
-        }
 
         aOlharParaSitio = true;
 
-        if (carregouE)
+        if (Keyboard.current != null &&
+            Keyboard.current.eKey.wasPressedThisFrame)
         {
             ColocarPainel();
         }
@@ -125,15 +111,15 @@ public class SistemaPaineis : MonoBehaviour
     private void ColocarPainel()
     {
         painelSolar.transform.SetParent(null);
-        painelSolar.transform.position = sitioPainel.transform.position;
-        painelSolar.transform.rotation = sitioPainel.transform.rotation;
+
+        painelSolar.transform.SetPositionAndRotation(
+            sitioPainel.transform.position,
+            sitioPainel.transform.rotation
+        );
 
         foreach (Collider col in colisores)
-        {
             col.enabled = true;
-        }
 
-        // Esconde o realce verde
         sitioPainel.SetActive(false);
 
         aSegurar = false;
@@ -142,23 +128,26 @@ public class SistemaPaineis : MonoBehaviour
 
         Debug.Log("Painel solar colocado!");
 
-        // Avisa o painel de missões: +1 em Panels/Turbines
+        // Conta apenas o painel solar.
         if (MissionManager2.Instance != null)
         {
-            MissionManager2.Instance.AddProgress(MissionType2.PanelsTurbines);
+            MissionManager2.Instance.AddProgress(
+                MissionType2.SolarPanel
+            );
         }
         else
         {
-            Debug.LogWarning("SistemaPaineis: não há MissionManager2 na cena, a missão não foi contada.", this);
+            Debug.LogWarning(
+                "Não existe MissionManager2 na cena!",
+                this
+            );
         }
     }
 
     private void OnGUI()
     {
         if (!aOlharParaSitio)
-        {
             return;
-        }
 
         GUIStyle estilo = new GUIStyle();
         estilo.fontSize = 20;
@@ -167,7 +156,8 @@ public class SistemaPaineis : MonoBehaviour
         estilo.alignment = TextAnchor.MiddleCenter;
 
         GUI.Label(
-            new Rect(0, Screen.height * 0.65f, Screen.width, 40),
+            new Rect(0, Screen.height * 0.65f,
+            Screen.width, 40),
             "Press E to Place Solar Panel",
             estilo
         );
