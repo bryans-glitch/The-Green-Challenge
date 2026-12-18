@@ -10,6 +10,11 @@ public class SistemaMachado : MonoBehaviour
     public Transform pontoMachado;
     public TextMeshProUGUI mensagemMachado;
 
+    [Header("Mensagens")]
+    public TextMeshProUGUI promptApanharMachado;
+    public TextMeshProUGUI promptLargarMachado;
+    public TextMeshProUGUI promptCortar;
+
     [Header("Configurações")]
     public float distanciaMachado = 5f;
     public float distanciaRegresso = 2f;
@@ -30,6 +35,8 @@ public class SistemaMachado : MonoBehaviour
             escalaOriginal = machado.transform.localScale;
             paiOriginal = machado.transform.parent;
         }
+
+        AtualizarMensagens(false, false, false);
     }
 
     void Update()
@@ -49,7 +56,9 @@ public class SistemaMachado : MonoBehaviour
             bool perto = distancia <= distanciaMachado;
 
             if (mensagemMachado != null)
-                mensagemMachado.gameObject.SetActive(perto);
+                mensagemMachado.gameObject.SetActive(false);
+
+            AtualizarMensagens(perto, false, false);
 
             if (perto && Input.GetKeyDown(KeyCode.E))
             {
@@ -58,8 +67,7 @@ public class SistemaMachado : MonoBehaviour
         }
         else
         {
-            if (mensagemMachado != null)
-                mensagemMachado.gameObject.SetActive(false);
+            AtualizarMensagens(false, true, true);
 
             if (Input.GetKeyDown(KeyCode.Q))
             {
@@ -68,12 +76,26 @@ public class SistemaMachado : MonoBehaviour
         }
     }
 
+    void AtualizarMensagens(bool apanhar, bool largar, bool cortar)
+    {
+        if (promptApanharMachado != null)
+            promptApanharMachado.gameObject.SetActive(apanhar);
+
+        if (promptLargarMachado != null)
+            promptLargarMachado.gameObject.SetActive(largar);
+
+        if (promptCortar != null)
+            promptCortar.gameObject.SetActive(cortar);
+    }
+
     void ApanharMachado()
     {
         machadoNaMao = true;
 
         if (mensagemMachado != null)
             mensagemMachado.gameObject.SetActive(false);
+
+        AtualizarMensagens(false, true, true);
 
         Debug.Log("MACHADO APANHADO!");
 
@@ -193,5 +215,7 @@ public class SistemaMachado : MonoBehaviour
         }
 
         machadoNaMao = false;
+
+        AtualizarMensagens(false, false, false);
     }
 }

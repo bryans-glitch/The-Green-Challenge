@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using TMPro;
 
 public class SistemaSementes : MonoBehaviour
 {
@@ -11,6 +12,11 @@ public class SistemaSementes : MonoBehaviour
     [Header("Configurações")]
     public float distancia = 5f;
     public float distanciaRegresso = 2f;
+
+    [Header("Mensagens")]
+    public TextMeshProUGUI promptApanharSaco;
+    public TextMeshProUGUI promptLargarSaco;
+    public TextMeshProUGUI promptPlantar;
 
     private bool sacoNaMao = false;
 
@@ -29,6 +35,8 @@ public class SistemaSementes : MonoBehaviour
         SacoNaMaoGlobal = false;
         FrameApanhouSaco = -1;
 
+        AtualizarMensagens(false, false, false);
+
         if (sacoSementes != null)
         {
             posicaoOriginal = sacoSementes.transform.position;
@@ -46,14 +54,55 @@ public class SistemaSementes : MonoBehaviour
 
         if (!sacoNaMao)
         {
-            if (Input.GetKeyDown(KeyCode.E))
+            Ray raio = new Ray(
+                camara.transform.position,
+                camara.transform.forward
+            );
+
+            RaycastHit hit;
+
+            bool perto = false;
+
+            if (Physics.Raycast(raio, out hit, distancia))
+            {
+                if (hit.collider.transform == sacoSementes.transform ||
+                    hit.collider.transform.IsChildOf(sacoSementes.transform))
+                {
+                    perto = true;
+                }
+            }
+
+            AtualizarMensagens(perto, false, false);
+
+            if (perto && Input.GetKeyDown(KeyCode.E))
                 ApanharSaco();
         }
         else
         {
+            if (promptApanharSaco != null)
+                promptApanharSaco.gameObject.SetActive(false);
+
+            if (promptLargarSaco != null)
+                promptLargarSaco.gameObject.SetActive(true);
+
+            if (promptPlantar != null)
+                promptPlantar.gameObject.SetActive(true);
+
             if (Input.GetKeyDown(KeyCode.Q))
                 LargarSaco();
         }
+    }
+
+    void AtualizarMensagens(bool apanhar, bool largar, bool plantar)
+    {
+        if (promptApanharSaco != null)
+            promptApanharSaco.gameObject.SetActive(apanhar);
+
+        if (promptLargarSaco != null)
+            promptLargarSaco.gameObject.SetActive(largar);
+
+        if (promptPlantar != null)
+            promptPlantar.gameObject.SetActive(plantar);
     }
 
     void ApanharSaco()
@@ -186,6 +235,8 @@ public class SistemaSementes : MonoBehaviour
 
         sacoNaMao = false;
         SacoNaMaoGlobal = false;
+
+        AtualizarMensagens(false, false, false);
 
         Debug.Log("ESTADO DO SACO: " + SacoNaMaoGlobal);
     }
