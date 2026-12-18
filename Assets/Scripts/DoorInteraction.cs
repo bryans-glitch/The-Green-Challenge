@@ -88,7 +88,12 @@ public class DoorInteraction : MonoBehaviour
                 target.gameObject == gameObject)
             {
                 isOpen = !isOpen;
+Animator armsAnimator = playerCamera.GetComponentInChildren<Animator>();
 
+if (armsAnimator != null)
+{
+    armsAnimator.SetTrigger("InteragirLuz");
+}
                 doorAnimator.SetBool(animBoolName, isOpen);
 
                 Debug.Log(

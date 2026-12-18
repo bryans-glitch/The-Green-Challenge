@@ -74,8 +74,17 @@ public class LightSwitchInteraction : MonoBehaviour
         if (Keyboard.current != null &&
             Keyboard.current.eKey.wasPressedThisFrame)
         {
-            ToggleLights();
-        }
+            
+    Animator armsAnimator = playerCamera.GetComponentInChildren<Animator>();
+
+    if (armsAnimator != null)
+    {
+        armsAnimator.SetTrigger("InteragirLuz");
+    }
+
+    ToggleLights();
+}
+        
     }
 
     private void ToggleLights()
