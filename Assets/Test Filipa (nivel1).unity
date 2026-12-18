@@ -11007,7 +11007,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 30, y: 30}
+  m_AnchoredPosition: {x: 115, y: 30}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &593124570
@@ -15472,8 +15472,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b6a9c7730ba8cf44fa56c332647de0e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantingInteractor
-  interactionDistance: 3
   playerCamera: {fileID: 0}
+  seedInventory: {fileID: 0}
+  interactionDistance: 3
 --- !u!114 &853642999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22921,7 +22922,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 30, y: 30}
+  m_AnchoredPosition: {x: 115, y: 30}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1240695555
@@ -28437,19 +28438,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ed84aa99817dd640bf507fabb228f55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoilPlot
+  soilCropType: 0
   earthHillPrefab: {fileID: 1689076489521159162, guid: 1936f238e71db4531bfe8d26742e2d98, type: 3}
+  carrotPlantPrefab: {fileID: 0}
+  carrotFruitPrefab: {fileID: 0}
   turnipPlantPrefab: {fileID: 1000010164499024, guid: fec495381c852454c8ea22cd88a4c262, type: 3}
   turnipFruitPrefab: {fileID: 1000013984154124, guid: 7037b40fd3e74bf41a4c4483f7d61574, type: 3}
-  plantPositions:
-  - {fileID: 1320302366}
-  - {fileID: 486524668}
-  - {fileID: 1433097036}
-  - {fileID: 1815182581}
-  fruitPositions:
-  - {fileID: 1103938917}
-  - {fileID: 2077148075}
-  - {fileID: 362352383}
-  - {fileID: 21359054}
+  pumpkinPlantPrefab: {fileID: 0}
+  pumpkinFruitPrefab: {fileID: 0}
+  cornFruitPrefab: {fileID: 0}
+  spacing: 0.6
+  plantHeight: 0
+  fruitHeight: 0
   earthHillTime: 2
   plantGrowthTime: 8
   plantScaleMultiplier: 3
@@ -34259,7 +34259,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 30, y: 30}
+  m_AnchoredPosition: {x: 115, y: 30}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1792739132
