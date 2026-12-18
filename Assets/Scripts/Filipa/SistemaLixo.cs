@@ -1,4 +1,6 @@
+
 using UnityEngine;
+using TMPro;
 
 public class SistemaLixo : MonoBehaviour
 {
@@ -6,38 +8,98 @@ public class SistemaLixo : MonoBehaviour
     public Camera camara;
     public Transform pontoDeTransporte;
 
+    [Header("Mensagens")]
+    public TextMeshProUGUI promptAgarrar;
+    public TextMeshProUGUI promptLargar;
+    public TextMeshProUGUI promptDepositar;
+
     [Header("Configurações")]
-    public float distancia = 10f;
+    public float distancia = 3f;
 
     private GameObject lixoAtual;
     private Collider[] colisoresLixo;
 
+    void Start()
+    {
+        AtualizarPrompts(false, false, false);
+    }
+
     void Update()
     {
-        // APANHAR OU DEPOSITAR COM E
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            if (lixoAtual == null)
-            {
-                ApanharLixo();
-            }
-            else
-            {
-                TentarDepositar();
-            }
-        }
+        if (camara == null || pontoDeTransporte == null)
+            return;
 
-        // LARGAR LIVREMENTE COM Q
-        if (Input.GetKeyDown(KeyCode.Q))
+        if (lixoAtual == null)
         {
-            if (lixoAtual != null)
-            {
+            bool pertoLixo = VerificarLixoProximo();
+
+            AtualizarPrompts(pertoLixo, false, false);
+
+            if (Input.GetKeyDown(KeyCode.E))
+                ApanharLixo();
+        }
+        else
+        {
+            bool pertoEcoponto = VerificarEcopontoProximo();
+
+            AtualizarPrompts(false, true, pertoEcoponto);
+
+            if (Input.GetKeyDown(KeyCode.E))
+                TentarDepositar();
+
+            if (Input.GetKeyDown(KeyCode.Q))
                 LargarLivremente();
-            }
         }
     }
 
-    // APANHAR LIXO
+    void AtualizarPrompts(bool agarrar, bool largar, bool depositar)
+    {
+        if (promptAgarrar != null)
+            promptAgarrar.gameObject.SetActive(agarrar);
+
+        if (promptLargar != null)
+            promptLargar.gameObject.SetActive(largar);
+
+        if (promptDepositar != null)
+            promptDepositar.gameObject.SetActive(depositar);
+    }
+
+    bool VerificarLixoProximo()
+    {
+        Ray raio = new Ray(
+            camara.transform.position,
+            camara.transform.forward
+        );
+
+        RaycastHit[] hits = Physics.RaycastAll(raio, distancia);
+
+        foreach (RaycastHit hit in hits)
+        {
+            if (hit.collider.GetComponentInParent<IdentificarLixo>() != null)
+                return true;
+        }
+
+        return false;
+    }
+
+    bool VerificarEcopontoProximo()
+    {
+        Ray raio = new Ray(
+            camara.transform.position,
+            camara.transform.forward
+        );
+
+        RaycastHit[] hits = Physics.RaycastAll(raio, distancia);
+
+        foreach (RaycastHit hit in hits)
+        {
+            if (hit.collider.GetComponentInParent<Ecoponto>() != null)
+                return true;
+        }
+
+        return false;
+    }
+
     void ApanharLixo()
     {
         Ray raio = new Ray(
@@ -62,12 +124,9 @@ public class SistemaLixo : MonoBehaviour
                     lixoAtual.GetComponentsInChildren<Collider>();
 
                 foreach (Collider col in colisoresLixo)
-                {
                     col.enabled = false;
-                }
 
                 lixoAtual.transform.SetParent(pontoDeTransporte);
-
                 lixoAtual.transform.localPosition = Vector3.zero;
                 lixoAtual.transform.localRotation = Quaternion.identity;
 
@@ -76,7 +135,6 @@ public class SistemaLixo : MonoBehaviour
         }
     }
 
-    // TENTAR DEPOSITAR
     void TentarDepositar()
     {
         Ray raio = new Ray(
@@ -97,12 +155,11 @@ public class SistemaLixo : MonoBehaviour
 
                 if (correto)
                 {
-                    Debug.Log("DEPOSITO CORRETO!");
-
-                    // Avisa o gestor de missões (conta +1 em "Separate waste")
                     if (MissionManager.Instance != null)
                     {
-                        MissionManager.Instance.AddProgress(MissionType.Waste);
+                        MissionManager.Instance.AddProgress(
+                            MissionType.Waste
+                        );
                     }
 
                     lixoAtual = null;
@@ -110,26 +167,12 @@ public class SistemaLixo : MonoBehaviour
                 }
                 else
                 {
-                    Debug.Log("DEPOSITO ERRADO!");
-
                     LargarLixo();
                 }
             }
         }
     }
 
-    // LARGAR LIXO ATRÁS E AO LADO DO JOGADOR
-    void LargarLixo()
-    {
-        Vector3 posicao =
-            camara.transform.position
-            - camara.transform.forward * 2.0f
-            + camara.transform.right * 0.8f;
-
-        LargarLixoNaPosicao(posicao);
-    }
-
-    // LARGAR LIVREMENTE NO LOCAL ONDE ESTÁ A SER SEGURADO
     void LargarLivremente()
     {
         Debug.Log("LIXO LARGADO LIVREMENTE!");
@@ -139,13 +182,21 @@ public class SistemaLixo : MonoBehaviour
         LargarLixoNaPosicao(posicao);
     }
 
-    // MÉTODO COMUM PARA LARGAR O LIXO NO CHÃO
+    void LargarLixo()
+    {
+        Vector3 posicao =
+            camara.transform.position
+            - camara.transform.forward * 2f
+            + camara.transform.right * 0.8f;
+
+        LargarLixoNaPosicao(posicao);
+    }
+
     void LargarLixoNaPosicao(Vector3 posicao)
     {
         if (lixoAtual == null)
             return;
 
-        // Procura o chão por baixo da posição escolhida
         RaycastHit[] hits = Physics.RaycastAll(
             posicao + Vector3.up * 10f,
             Vector3.down,
@@ -157,15 +208,12 @@ public class SistemaLixo : MonoBehaviour
 
         foreach (RaycastHit hit in hits)
         {
-            // Ignora o jogador
             if (hit.transform.root == transform.root)
                 continue;
 
-            // Ignora os ecopontos
             if (hit.collider.GetComponentInParent<Ecoponto>() != null)
                 continue;
 
-            // Escolhe a superfície mais baixa
             if (hit.point.y < alturaMaisBaixa)
             {
                 alturaMaisBaixa = hit.point.y;
@@ -180,21 +228,15 @@ public class SistemaLixo : MonoBehaviour
             return;
         }
 
-        // Retira o lixo do ponto de transporte
         lixoAtual.transform.SetParent(null);
-
         lixoAtual.transform.position = posicao;
 
-        // Reativa os colisores
         foreach (Collider col in colisoresLixo)
         {
             if (col != null)
-            {
                 col.enabled = true;
-            }
         }
 
-        // Corrige a altura para o objeto não ficar enterrado
         Bounds limites = new Bounds(
             lixoAtual.transform.position,
             Vector3.zero
@@ -227,9 +269,6 @@ public class SistemaLixo : MonoBehaviour
                 Vector3.up * correcao;
         }
 
-        Debug.Log("POSICAO FINAL DO LIXO: " + lixoAtual.transform.position);
-
-        // Limpa as referências
         lixoAtual = null;
         colisoresLixo = null;
     }
