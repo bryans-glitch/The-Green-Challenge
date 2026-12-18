@@ -1,91 +1,120 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlantingInteractor : MonoBehaviour
 {
-    public float interactionDistance = 3f;
+    [Header("References")]
     public Camera playerCamera;
+    public SeedInventory seedInventory;
 
-    private SoilPlot targetSoil;
-    private bool canShowPlantPrompt;
-    private bool canShowWaterPrompt;
+    [Header("Interaction")]
+    public float interactionDistance = 4f;
 
-    void Start()
+    private SeedBag currentBag;
+    private SoilPlot currentSoil;
+
+    private void Start()
     {
         if (playerCamera == null)
             playerCamera = Camera.main;
+
+        if (seedInventory == null)
+            seedInventory = GetComponent<SeedInventory>();
+
+        if (seedInventory == null)
+            seedInventory = FindFirstObjectByType<SeedInventory>();
     }
 
-    void Update()
+    private void Update()
     {
-        canShowPlantPrompt = false;
-        canShowWaterPrompt = false;
-        targetSoil = null;
+        currentBag = null;
+        currentSoil = null;
 
-        if (playerCamera == null)
-            return;
-
-        Ray ray = new Ray(
-            playerCamera.transform.position,
-            playerCamera.transform.forward
+        Ray ray = playerCamera.ViewportPointToRay(
+            new Vector3(0.5f, 0.5f, 0f)
         );
 
-        if (Physics.Raycast(ray, out RaycastHit hit, interactionDistance))
+        RaycastHit hit;
+
+        if (Physics.Raycast(ray, out hit, interactionDistance))
         {
-            SoilPlot soil = hit.collider.GetComponentInParent<SoilPlot>();
+            currentBag = hit.collider.GetComponentInParent<SeedBag>();
+            currentSoil = hit.collider.GetComponentInParent<SoilPlot>();
 
-            if (soil != null)
+            if (currentBag != null &&
+                Keyboard.current != null &&
+                Keyboard.current.eKey.wasPressedThisFrame)
             {
-                targetSoil = soil;
+                currentBag.SelectSeed(seedInventory);
+            }
 
-                canShowPlantPrompt = soil.CanPlant();
-                canShowWaterPrompt = soil.CanWater();
-
-                if (Keyboard.current != null)
+            if (currentSoil != null &&
+                Keyboard.current != null)
+            {
+                if (Keyboard.current.fKey.wasPressedThisFrame)
                 {
-                    if (canShowPlantPrompt &&
-                        Keyboard.current.fKey.wasPressedThisFrame)
+                    if (seedInventory != null &&
+                        seedInventory.hasSelectedSeed)
                     {
-                        targetSoil.TryPlant();
+                        currentSoil.TryPlant(seedInventory.selectedSeed);
                     }
+                    else
+                    {
+                        Debug.Log("Choose seeds first!");
+                    }
+                }
 
-                    if (canShowWaterPrompt &&
-                        Keyboard.current.gKey.wasPressedThisFrame)
-                    {
-                        targetSoil.WaterPlants();
-                    }
+                if (Keyboard.current.qKey.wasPressedThisFrame)
+                {
+                    currentSoil.WaterPlants();
                 }
             }
         }
     }
 
-    void OnGUI()
+    private void OnGUI()
     {
-        if (!canShowPlantPrompt && !canShowWaterPrompt)
-            return;
-
-        GUIStyle style = new GUIStyle();
-        style.fontSize = 20;
-        style.fontStyle = FontStyle.Bold;
-        style.normal.textColor = Color.white;
-        style.alignment = TextAnchor.MiddleCenter;
-
-        if (canShowPlantPrompt)
+        if (currentBag != null)
         {
             GUI.Label(
-                new Rect(0, Screen.height * 0.62f, Screen.width, 40),
-                "Press F to Plant",
-                style
+                new Rect(20, Screen.height - 80, 400, 30),
+                "Press E to select " + currentBag.seedType + " seeds"
             );
         }
 
-        if (canShowWaterPrompt)
+        if (currentSoil != null)
         {
-            GUI.Label(
-                new Rect(0, Screen.height * 0.67f, Screen.width, 40),
-                "Press G to Water",
-                style
-            );
+            if (seedInventory == null ||
+                !seedInventory.hasSelectedSeed)
+            {
+                GUI.Label(
+                    new Rect(20, Screen.height - 80, 500, 30),
+                    "Choose seeds before planting!"
+                );
+            }
+            else if (seedInventory.selectedSeed != currentSoil.soilCropType)
+            {
+                GUI.Label(
+                    new Rect(20, Screen.height - 80, 500, 30),
+                    "Wrong seeds for this soil!"
+                );
+            }
+            else if (currentSoil.CanPlant())
+            {
+                GUI.Label(
+                    new Rect(20, Screen.height - 80, 500, 30),
+                    "Press F to plant " + currentSoil.soilCropType
+                );
+            }
+
+            if (currentSoil.CanWater())
+            {
+                GUI.Label(
+                    new Rect(20, Screen.height - 50, 500, 30),
+                    "Press Q to water plants"
+                );
+            }
         }
     }
 }

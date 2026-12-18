@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -15,55 +16,54 @@ public class SistemaTurbinas : MonoBehaviour
     private bool aSegurar;
     private bool colocada;
     private bool aOlharParaSitio;
+
     private Collider[] colisores;
+    private Rigidbody[] rigidbodies;
 
     private void Awake()
     {
         if (camara == null)
-        {
             camara = Camera.main;
-        }
 
-        // Esconde SEMPRE o que existir, mesmo que falte alguma referência
         if (turbina != null)
         {
             colisores = turbina.GetComponentsInChildren<Collider>(true);
+            rigidbodies = turbina.GetComponentsInChildren<Rigidbody>(true);
+
             turbina.SetActive(false);
         }
 
         if (sitioTurbina != null)
-        {
             sitioTurbina.SetActive(false);
-        }
 
-        if (turbina == null || sitioTurbina == null || pontoDeTransporte == null)
+        if (camara == null || turbina == null ||
+            sitioTurbina == null || pontoDeTransporte == null)
         {
-            Debug.LogError("Faltam referências no SistemaTurbinas! Preenche todos os campos no Inspector.", this);
+            Debug.LogError(
+                "SistemaTurbinas: faltam referências no Inspector!",
+                this
+            );
+
             enabled = false;
         }
     }
 
-    // Chamado pela caixa de ferramentas depois de o painel ser colocado
-    [ContextMenu("Receber turbina (teste)")]
     public void ReceberTurbina()
     {
-        if (colisores == null || turbina == null || sitioTurbina == null || pontoDeTransporte == null)
-        {
-            Debug.LogError("SistemaTurbinas: não é possível receber a turbina, faltam referências.", this);
-            return;
-        }
-
         if (aSegurar || colocada)
-        {
             return;
-        }
 
         turbina.SetActive(true);
         sitioTurbina.SetActive(true);
 
+        // Desativar física durante o transporte.
         foreach (Collider col in colisores)
-        {
             col.enabled = false;
+
+        foreach (Rigidbody rb in rigidbodies)
+        {
+            rb.isKinematic = true;
+            rb.useGravity = false;
         }
 
         turbina.transform.SetParent(pontoDeTransporte);
@@ -71,6 +71,7 @@ public class SistemaTurbinas : MonoBehaviour
         turbina.transform.localRotation = Quaternion.identity;
 
         aSegurar = true;
+
         Debug.Log("Turbina recebida!");
     }
 
@@ -79,9 +80,7 @@ public class SistemaTurbinas : MonoBehaviour
         aOlharParaSitio = false;
 
         if (!aSegurar)
-        {
             return;
-        }
 
         Ray raio = new Ray(
             camara.transform.position,
@@ -94,14 +93,10 @@ public class SistemaTurbinas : MonoBehaviour
             distancia,
             Physics.DefaultRaycastLayers,
             QueryTriggerInteraction.Collide))
-        {
             return;
-        }
 
         if (!hit.collider.transform.IsChildOf(sitioTurbina.transform))
-        {
             return;
-        }
 
         aOlharParaSitio = true;
 
@@ -114,41 +109,58 @@ public class SistemaTurbinas : MonoBehaviour
 
     private void ColocarTurbina()
     {
-        turbina.transform.SetParent(null);
-        turbina.transform.position = sitioTurbina.transform.position;
-        turbina.transform.rotation = sitioTurbina.transform.rotation;
+        // Guardar a posição EXATA do indicador verde.
+        Vector3 posicaoFinal = sitioTurbina.transform.position;
+        Quaternion rotacaoFinal = sitioTurbina.transform.rotation;
 
-        foreach (Collider col in colisores)
+        // Separar completamente a turbina do ponto de transporte.
+        turbina.transform.SetParent(null);
+
+        // Aplicar posição e rotação do indicador.
+        turbina.transform.SetPositionAndRotation(
+            posicaoFinal,
+            rotacaoFinal
+        );
+
+        // Manter a física controlada.
+        foreach (Rigidbody rb in rigidbodies)
         {
-            col.enabled = true;
+            rb.linearVelocity = Vector3.zero;
+            rb.angularVelocity = Vector3.zero;
+            rb.isKinematic = true;
+            rb.useGravity = false;
         }
 
-        // Esconde o realce
+        foreach (Collider col in colisores)
+            col.enabled = true;
+
         sitioTurbina.SetActive(false);
 
         aSegurar = false;
         colocada = true;
         aOlharParaSitio = false;
 
-        Debug.Log("Turbina colocada!");
+        Debug.Log("Turbina colocada na posição independente!");
 
-        // Avisa o painel de missões: +1 em Panels/Turbines
         if (MissionManager2.Instance != null)
         {
-            MissionManager2.Instance.AddProgress(MissionType2.PanelsTurbines);
+            MissionManager2.Instance.AddProgress(
+                MissionType2.PanelsTurbines
+            );
         }
         else
         {
-            Debug.LogWarning("SistemaTurbinas: não há MissionManager2 na cena, a missão não foi contada.", this);
+            Debug.LogWarning(
+                "Não existe MissionManager2 na cena.",
+                this
+            );
         }
     }
 
     private void OnGUI()
     {
         if (!aOlharParaSitio)
-        {
             return;
-        }
 
         GUIStyle estilo = new GUIStyle();
         estilo.fontSize = 20;
@@ -157,7 +169,8 @@ public class SistemaTurbinas : MonoBehaviour
         estilo.alignment = TextAnchor.MiddleCenter;
 
         GUI.Label(
-            new Rect(0, Screen.height * 0.65f, Screen.width, 40),
+            new Rect(0, Screen.height * 0.65f,
+            Screen.width, 40),
             "Press E to Place Wind Turbine",
             estilo
         );

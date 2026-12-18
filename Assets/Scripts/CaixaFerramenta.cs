@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -18,9 +19,7 @@ public class CaixaFerramentas : MonoBehaviour
     private void Start()
     {
         if (camara == null)
-        {
             camara = Camera.main;
-        }
 
         if (sistemaPaineis == null || sistemaTurbinas == null)
         {
@@ -33,8 +32,6 @@ public class CaixaFerramentas : MonoBehaviour
     {
         aOlharParaCaixa = false;
 
-        // Depois de aberta: espera que o painel seja colocado
-        // e só então entrega a turbina
         if (aberta)
         {
             if (!turbinaEntregue && sistemaPaineis.PainelColocado)
@@ -42,6 +39,7 @@ public class CaixaFerramentas : MonoBehaviour
                 turbinaEntregue = true;
                 sistemaTurbinas.ReceberTurbina();
             }
+
             return;
         }
 
@@ -55,18 +53,14 @@ public class CaixaFerramentas : MonoBehaviour
             out RaycastHit hit,
             distancia,
             Physics.DefaultRaycastLayers,
-            QueryTriggerInteraction.Collide);
+            QueryTriggerInteraction.Collide
+        );
 
         if (!acertou)
-        {
             return;
-        }
 
-        // Só reage se o jogador estiver a olhar para ESTA caixa
         if (!hit.collider.transform.IsChildOf(transform))
-        {
             return;
-        }
 
         aOlharParaCaixa = true;
 
@@ -74,9 +68,7 @@ public class CaixaFerramentas : MonoBehaviour
             Keyboard.current.eKey.wasPressedThisFrame;
 
         if (carregouE)
-        {
             AbrirCaixa();
-        }
     }
 
     private void AbrirCaixa()
@@ -84,7 +76,6 @@ public class CaixaFerramentas : MonoBehaviour
         aberta = true;
         aOlharParaCaixa = false;
 
-        // Primeiro só o painel; a turbina vem depois de colocar o painel
         sistemaPaineis.ReceberPainel();
 
         Debug.Log("Caixa de ferramentas aberta!");
@@ -93,9 +84,7 @@ public class CaixaFerramentas : MonoBehaviour
     private void OnGUI()
     {
         if (!aOlharParaCaixa)
-        {
             return;
-        }
 
         GUIStyle estilo = new GUIStyle();
         estilo.fontSize = 20;
@@ -105,7 +94,7 @@ public class CaixaFerramentas : MonoBehaviour
 
         GUI.Label(
             new Rect(0, Screen.height * 0.65f, Screen.width, 40),
-            "Press E to Open Toolbox",
+            "Press E to build a Solar Panel",
             estilo
         );
     }
